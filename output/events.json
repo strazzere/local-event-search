@@ -1,16 +1,14 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-07T22:43:29.075Z",
-    "eventCount": 191,
-    "venueCount": 14,
+    "generatedAt": "2026-12-15T06:30:03.429Z",
+    "eventCount": 133,
+    "venueCount": 12,
     "venues": [
       "@the Grounds",
       "Auburn State Recreation Area",
       "Blue Line Arts",
-      "Crooked Lane Brewing",
       "Fowler Ranch",
-      "High Hand Brewing Company",
       "Mindscape Fermentations",
       "Moonraker Brewing",
       "Omakase Por Favor",
@@ -22,1161 +20,6 @@
     ]
   },
   "events": [
-    {
-      "id": "evt-43ca32e7",
-      "title": "After Hours Trivia at the Rocklin Library",
-      "description": "Join us for a fun night of trivia at the library! Bring your friends, form a team, and compete for prizes. Don’t miss out on the fun! This Month's Theme: General Knowledge From literature to science, pop culture to music, test your knowledge in a variety of topics!",
-      "date": "2026-12-06T17:30:00-08:00",
-      "startTime": "5:30 PM",
-      "endTime": "7:00 PM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia",
-        "music"
-      ],
-      "url": "https://placer.libcal.com/calendar/Rocklin/Trivia",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-f5d00eaa",
-      "title": "Doggiestyle Hot Dogs",
-      "date": "2026-12-07T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "food",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.752Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-78b67175",
-      "title": "West Coast Tacos",
-      "date": "2026-12-08T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "food",
-      "tags": [
-        "food"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-a1254767",
-      "title": "Remedy Supply Co. @ Roseville Farmer’s Market",
-      "description": "Our sister coffee roasting company, Remedy Supply Co., has a booth every week, offering a selection of their great coffees. From staple blends and unique single origins to instant coffee and cold brew concentrate—they aim to connect our community with coffee. One cup at a time. The Fountains Roseville 1013 Galleria Blvd Roseville, CA 95678 RemedySupplyCo.com @remedysupply.co",
-      "date": "2026-12-08T00:00:00-08:00",
-      "startTime": "12:00 AM",
-      "endTime": "5:00 AM",
-      "venue": {
-        "name": "The Pour Choice",
-        "address": "177 Sacramento St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://thepourchoice.com/events/",
-        "lat": 38.895019,
-        "lng": -121.07801
-      },
-      "type": "beer",
-      "tags": [
-        "beer"
-      ],
-      "url": "https://thepourchoice.com/event/roseville-farmers-market/",
-      "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/roseville.png",
-      "price": "0",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.056Z",
-      "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-f8743476",
-      "title": "Baby Lapsit at the Auburn Library",
-      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
-      "date": "2026-12-08T09:30:00-08:00",
-      "startTime": "9:30 AM",
-      "endTime": "10:30 AM",
-      "venue": {
-        "name": "Placer County Library - Auburn",
-        "address": "350 Nevada St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://placer.libcal.com/calendar/auburn",
-        "lat": 38.906594,
-        "lng": -121.082352
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/event/17437243",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.234Z",
-      "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-43a1ff49",
-      "title": "Baby Lapsit at the Rocklin Library",
-      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
-      "date": "2026-12-08T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:30 AM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-288371a7",
-      "title": "Paint & Sip",
-      "date": "2026-12-09T00:00:00-08:00",
-      "startTime": "",
-      "venue": {
-        "name": "Mindscape Fermentations",
-        "address": "5424 Crossings Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://mindscape-fermentations.com/events/",
-        "phone": "(530) 820-4330",
-        "lat": 38.799853,
-        "lng": -121.203275
-      },
-      "type": "paint",
-      "tags": [
-        "paint"
-      ],
-      "url": "https://mindscape-fermentations.com/events/paint-sip-7-140-913/",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.275Z",
-      "source": "mindscape-fermentations",
-      "confidence": 0.8
-    },
-    {
-      "id": "evt-c256f1c9",
-      "title": "Bella Familia6pTrivia Night",
-      "date": "2026-12-09T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-66944ab5",
-      "title": "Bella Familia",
-      "date": "2026-12-09T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-c1a49db4",
-      "title": "Trivia Night",
-      "date": "2026-12-09T00:00:00-08:00",
-      "startTime": "6:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-0c9d40c6",
-      "title": "Toddler Time at the Auburn Library",
-      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
-      "date": "2026-12-09T09:30:00-08:00",
-      "startTime": "9:30 AM",
-      "endTime": "10:00 AM",
-      "venue": {
-        "name": "Placer County Library - Auburn",
-        "address": "350 Nevada St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://placer.libcal.com/calendar/auburn",
-        "lat": 38.906594,
-        "lng": -121.082352
-      },
-      "type": "other",
-      "tags": [
-        "for-kids"
-      ],
-      "url": "https://placer.libcal.com/event/17437323",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.234Z",
-      "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-5f64a327",
-      "title": "Baby Lapsit at the Granite Bay Library",
-      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
-      "date": "2026-12-09T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:30 AM",
-      "venue": {
-        "name": "Placer County Library - Granite Bay",
-        "address": "6475 Douglas Blvd",
-        "city": "Granite Bay",
-        "state": "CA",
-        "zip": "95746",
-        "url": "https://placer.libcal.com/calendar/granite-bay",
-        "lat": 38.743746,
-        "lng": -121.180929
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/calendar/GraniteBay/BabyLapsit",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.940Z",
-      "source": "placer-library-granite-bay",
-      "confidence": 1
-    },
-    {
-      "id": "evt-ceb43f83",
-      "title": "Toddler Time at the Rocklin Library",
-      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
-      "date": "2026-12-09T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:00 AM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "other",
-      "tags": [
-        "for-kids"
-      ],
-      "url": "https://placer.libcal.com/calendar/Rocklin/ToddlerTime",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-fc1fa658",
-      "title": "Builders Club at the Granite Bay Library",
-      "description": "Calling all LEGO® lovers! Join us each month to construct our building challenge or create your own design! No Registration Required",
-      "date": "2026-12-09T15:00:00-08:00",
-      "startTime": "3:00 PM",
-      "endTime": "4:00 PM",
-      "venue": {
-        "name": "Placer County Library - Granite Bay",
-        "address": "6475 Douglas Blvd",
-        "city": "Granite Bay",
-        "state": "CA",
-        "zip": "95746",
-        "url": "https://placer.libcal.com/calendar/granite-bay",
-        "lat": 38.743746,
-        "lng": -121.180929
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/calendar/GraniteBay/BuildersClub",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
-      "source": "placer-library-granite-bay",
-      "confidence": 1
-    },
-    {
-      "id": "evt-bff57ef4",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band Town City Rockers",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band Town City Rockers to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-09T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-38/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.003Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-919dd01b",
-      "title": "MUSIC BINGO!",
-      "date": "2026-12-10T00:00:00-08:00",
-      "startTime": "",
-      "venue": {
-        "name": "Mindscape Fermentations",
-        "address": "5424 Crossings Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://mindscape-fermentations.com/events/",
-        "phone": "(530) 820-4330",
-        "lat": 38.799853,
-        "lng": -121.203275
-      },
-      "type": "music",
-      "tags": [
-        "music"
-      ],
-      "url": "https://mindscape-fermentations.com/events/music-bingo-999-359-310-753-847-455-774-442-615-129-181-498-677-525-896-674-283-601-278-786-611-856-839-986-831-474-307-980-318-364-878-863-788-944-499-393-714-735-568-532-508/",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.276Z",
-      "source": "mindscape-fermentations",
-      "confidence": 0.8
-    },
-    {
-      "id": "evt-d606eed1",
-      "title": "JJ's Fusion",
-      "date": "2026-12-10T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-9be4b4e0",
-      "title": "Toddler Time at the Granite Bay Library",
-      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
-      "date": "2026-12-10T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:00 AM",
-      "venue": {
-        "name": "Placer County Library - Granite Bay",
-        "address": "6475 Douglas Blvd",
-        "city": "Granite Bay",
-        "state": "CA",
-        "zip": "95746",
-        "url": "https://placer.libcal.com/calendar/granite-bay",
-        "lat": 38.743746,
-        "lng": -121.180929
-      },
-      "type": "other",
-      "tags": [
-        "for-kids"
-      ],
-      "url": "https://placer.libcal.com/calendar/GraniteBay/ToddlerTime",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
-      "source": "placer-library-granite-bay",
-      "confidence": 1
-    },
-    {
-      "id": "evt-bd8336b3",
-      "title": "Baby Lapsit at the Rocklin Library",
-      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
-      "date": "2026-12-10T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:30 AM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-5a6280b6",
-      "title": "Fowler Ranch hosts a weekly cornhole competition open to anyone.",
-      "date": "2026-12-10T14:42:40-08:00",
-      "startTime": "6:00pm",
-      "venue": {
-        "name": "Fowler Ranch",
-        "address": "3111 Lincoln Newcastle Hwy",
-        "city": "Lincoln",
-        "state": "CA",
-        "zip": "95648",
-        "url": "https://www.fowlerranch.com/entertainment",
-        "lat": 38.886578,
-        "lng": -121.236461
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": true,
-      "recurringPattern": "weekly:thursday",
-      "scrapedAt": "2026-12-07T22:42:40.100Z",
-      "source": "fowler-ranch",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-35eaece1",
-      "title": "Book Club at the Rocklin Library",
-      "description": "Join us for our monthly book club discussions for adults. You'll meet new people with similar interests and chat with our library staff about our monthly selection. Learn and discuss different perspectives in this safe and respectful environment. No Registration Required",
-      "date": "2026-12-10T15:30:00-08:00",
-      "startTime": "3:30 PM",
-      "endTime": "4:30 PM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "workshop",
-      "tags": [
-        "workshop"
-      ],
-      "url": "https://placer.libcal.com/calendar/Rocklin/BookClub",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-cb47a9ee",
-      "title": "Live Music with Zach Olmos",
-      "description": "Family friendly free live music every Friday night! (Recurring: Does not Repeat)",
-      "date": "2026-12-10T16:00:00-08:00",
-      "startTime": "05:00 PM - 08:00 PM",
-      "venue": {
-        "name": "Crooked Lane Brewing",
-        "address": "536 Grass Valley Hwy",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://crookedlanebrewing.com/auburn-crooked-lane-brewing-company-events",
-        "phone": "(530) 878-7848",
-        "lat": 38.909827,
-        "lng": -121.077143
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "for-kids",
-        "friday"
-      ],
-      "imageUrl": "https://static.spotapps.co/spots/3e/b20435c79d40f1a01438559ccebcb3/w926",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:25.607Z",
-      "source": "crooked-lane-brewing",
-      "confidence": 0.95
-    },
-    {
-      "id": "evt-05c27c74",
-      "title": "2026 Scholastic Book Fair - Special Shopping Event",
-      "description": "2026 Scholastic Book Fair in Library. E-wallet link: https://bookfairs.scholastic.com/bf/penrynelementaryschool?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAWDGMVleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTpiZmy4OYjYJEsQbl8oVoYTEKDe4nNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9wlasLp7TkEQRAN8gnEAAtAa62tli0JYGZRM-goluk837QJ28E_12i8yGt2_aem_i0heKkW0w_dr_Frn9E45-w Join with Google Meet: https://meet.google.com/fbw-xket-vpt Or dial: (US) +1 484-546-8278 PIN: 387405271# More phone numbers: https://tel.meet/fbw-xket-vpt?pin=7378555276725&hs=7 Learn more about Meet at: https://support.google.com/a/users/answer/9282720",
-      "date": "2026-12-10T18:30:00-08:00",
-      "startTime": "6:30 PM",
-      "endTime": "8:30 PM",
-      "venue": {
-        "name": "Penryn School / Penryn PTC",
-        "address": "2001 Taylor Rd",
-        "city": "Penryn",
-        "state": "CA",
-        "zip": "95663",
-        "url": "https://www.penrynptc.com/calendar",
-        "lat": 38.851,
-        "lng": -121.1858
-      },
-      "type": "workshop",
-      "tags": [
-        "workshop",
-        "special"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.485Z",
-      "source": "penryn-ptc",
-      "confidence": 0.95
-    },
-    {
-      "id": "evt-ae325711",
-      "title": "Quarry Loop",
-      "description": "When: Friday December 11, 2026 at 09:00 AM Where: Quarry Trail Hike Details: Four miles, easy-moderate pace. Starting from Quarry Trail, we’ll divert and climb 400’ up an unnamed trail and then PGE trail to reach a grand view of the upper limestone quarry. From there we turn back down to explore the lower Quarry, peer into Hawver Cave, then enjoy Middle Fork views, interpretive posters and a break at the picnic tables before returning to our start via the Quarry Trail. Limestone has been mine...",
-      "date": "2026-12-11T00:00:00-08:00",
-      "startTime": "09:00 AM",
-      "venue": {
-        "name": "Auburn State Recreation Area",
-        "address": "501 El Dorado Street",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://www.parks.ca.gov/?page_id=26506",
-        "phone": "(530) 745-2202",
-        "lat": 38.901562,
-        "lng": -121.055992
-      },
-      "type": "paint",
-      "tags": [
-        "paint",
-        "friday"
-      ],
-      "url": "https://www.parks.ca.gov/?page_id=26506",
-      "price": "Free",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.924Z",
-      "source": "auburn-sra",
-      "confidence": 1
-    },
-    {
-      "id": "evt-5539cab7",
-      "title": "Bella Familia",
-      "date": "2026-12-11T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-cba5a642",
-      "title": "2026 Scholastic Book Fair",
-      "description": "2026 Scholastic Book Fair in Library. E-wallet link: https://bookfairs.scholastic.com/bf/penrynelementaryschool?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAWDGMVleHRuA2FlbQIxMQBwZG9mAmZkaWQWUTpiZmy4OYjYJEsQbl8oVoYTEKDe4nNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp9wlasLp7TkEQRAN8gnEAAtAa62tli0JYGZRM-goluk837QJ28E_12i8yGt2_aem_i0heKkW0w_dr_Frn9E45-w Join with Google Meet: https://meet.google.com/kzs-iqrx-rpv Or dial: (US) +1 515-497-4638 PIN: 242055337# More phone numbers: https://tel.meet/kzs-iqrx-rpv?pin=7154905841292&hs=7 Learn more about Meet at: https://support.google.com/a/users/answer/9282720",
-      "date": "2026-12-11T07:45:00-08:00",
-      "startTime": "7:45 AM",
-      "endTime": "8:20 AM",
-      "venue": {
-        "name": "Penryn School / Penryn PTC",
-        "address": "2001 Taylor Rd",
-        "city": "Penryn",
-        "state": "CA",
-        "zip": "95663",
-        "url": "https://www.penrynptc.com/calendar",
-        "lat": 38.851,
-        "lng": -121.1858
-      },
-      "type": "workshop",
-      "tags": [
-        "workshop"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.485Z",
-      "source": "penryn-ptc",
-      "confidence": 0.95
-    },
-    {
-      "id": "evt-a53db4f7",
-      "title": "Toddler Time at the Rocklin Library",
-      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
-      "date": "2026-12-11T09:30:00-08:00",
-      "startTime": "9:30 AM",
-      "endTime": "10:00 AM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "other",
-      "tags": [
-        "for-kids"
-      ],
-      "url": "https://placer.libcal.com/event/16047471",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-d961cd87",
-      "title": "Fowler Ranch presents a weekly Trivia competition hosted by Brain Freeze! Come out and win some prizes!",
-      "date": "2026-12-11T14:42:40-08:00",
-      "startTime": "6:00pm",
-      "venue": {
-        "name": "Fowler Ranch",
-        "address": "3111 Lincoln Newcastle Hwy",
-        "city": "Lincoln",
-        "state": "CA",
-        "zip": "95648",
-        "url": "https://www.fowlerranch.com/entertainment",
-        "lat": 38.886578,
-        "lng": -121.236461
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "isRecurring": true,
-      "recurringPattern": "weekly:friday",
-      "scrapedAt": "2026-12-07T22:42:40.100Z",
-      "source": "fowler-ranch",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-03e12858",
-      "title": "On Stage with Total Recall",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Total Recall. Hailing from Sacramento, CA, Total Recall provides an authentic experience of 90’s alternative rock. Their performance will transport you back to the golden era of bands like Weezer, Foo Fighters, Third Eye Blind, and many more. You can learn more about them by clicking here to visit their Facebook page . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-11T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-total-recall-11/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/10/High-Hand-Brewery-Music-Total-Recall.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.004Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-4f4dd24e",
-      "title": "MADE Hoops West Coast Circuit Session 1",
-      "description": "MADE Hoops Girls & Boys Middle School Circuits are designed to bring together the best teams from not only across the region, but across the country as well. With stops in Arizona and California, and a championship weekend stop in Las Vegas, players, parents and coaches are given a high level basketball experience designed to prepare them for their future in an ultra competitive basketball space. MADE Hoops stops @the Grounds December 12-13, 2026! @the Grounds Parking : $15 Hotel Information Girls Circuit Boys Circuit",
-      "date": "2026-12-12T00:00:00-08:00",
-      "startTime": "12:00 AM",
-      "endTime": "11:59 PM",
-      "venue": {
-        "name": "@the Grounds",
-        "address": "700 Event Center Dr",
-        "city": "Roseville",
-        "state": "CA",
-        "zip": "95678",
-        "url": "https://www.atthegrounds.com/events/",
-        "lat": 38.758255,
-        "lng": -121.298361
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://www.atthegrounds.com/event/made-hoops-west-coast-circuit-2/",
-      "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/06/Featured-Images-ATG-33.png",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.551Z",
-      "source": "at-the-grounds",
-      "confidence": 1
-    },
-    {
-      "id": "evt-8be84ab7",
-      "title": "80’s New Wave Night with DJ Snacks",
-      "date": "2026-12-12T00:00:00-08:00",
-      "startTime": "",
-      "venue": {
-        "name": "Mindscape Fermentations",
-        "address": "5424 Crossings Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://mindscape-fermentations.com/events/",
-        "phone": "(530) 820-4330",
-        "lat": 38.799853,
-        "lng": -121.203275
-      },
-      "type": "music",
-      "tags": [
-        "music"
-      ],
-      "url": "https://mindscape-fermentations.com/events/80s-new-wave-night-with-dj-snacks-455/",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.276Z",
-      "source": "mindscape-fermentations",
-      "confidence": 0.8
-    },
-    {
-      "id": "evt-372c7597",
-      "title": "Fry Boys",
-      "date": "2026-12-12T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-d94d4308",
-      "title": "Pictures with Santa!",
-      "date": "2026-12-12T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-11410bdb",
-      "title": "Remedy Supply Co. @ Auburn Farmer’s Market",
-      "description": "Our sister boutique coffee roasting company, Remedy Supply Co., has a booth every week, selling all the great coffees they have to offer. From staple blends and unique single origins to instant coffee and cold brew concentrate—they aim to connect our community with coffee. One cup at a time. 150 Auburn Folsom Rd. Auburn, CA 95603 RemedySupplyCo.com @remedysupply.co",
-      "date": "2026-12-12T00:00:00-08:00",
-      "startTime": "12:00 AM",
-      "endTime": "4:00 AM",
-      "venue": {
-        "name": "The Pour Choice",
-        "address": "177 Sacramento St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://thepourchoice.com/events/",
-        "lat": 38.895019,
-        "lng": -121.07801
-      },
-      "type": "beer",
-      "tags": [
-        "beer"
-      ],
-      "url": "https://thepourchoice.com/event/auburn-farmers-market/",
-      "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/auburn.png",
-      "price": "0",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.056Z",
-      "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-65ac0f2f",
-      "title": "On Stage with Rogue",
-      "description": "Rogue is a powerhouse four-piece hard rock band that has anchored the Sacramento and regional Northern California music scene for nearly three decades. Known for their heavy, driving energy, the band delivers an explosive mix of original music and classic rock covers that consistently packs regional venues. The group features the powerful, blues-infused lead vocals of Randy Scoles (known for his work with the Ronnie Montrose Band), founding bassist Nick Nichols, and thunderous drummer Bobby Contreras, with renowned regional guitarist Billy Raney (formerly of the Frank Hannon Band) now fueling the band’s fierce guitar attack. You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-12T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-rogue-8/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/11/High-Hand-Brewery-Music-Rogue.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.004Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-7c0277d7",
-      "title": "Shadow Pack Promotions: IKF Point Muay Thai",
-      "description": "NO KNOCKOUTS ALLOWED . Shadow Pack IKF PMT hits Roseville, CA, bringing a full day of high-energy, semi-contact Point Muay Thai competition. Sanctioned by the IKF, this event focuses on skill, control, and technique in a safe and competitive environment. The mission stays the same: keep improving every event and deliver the best experience possible for both the fighters and the spectators. @the Grounds Parking: $15 Hotel Information",
-      "date": "2026-12-13T00:00:00-08:00",
-      "startTime": "12:00 AM",
-      "endTime": "11:59 PM",
-      "venue": {
-        "name": "@the Grounds",
-        "address": "700 Event Center Dr",
-        "city": "Roseville",
-        "state": "CA",
-        "zip": "95678",
-        "url": "https://www.atthegrounds.com/events/",
-        "lat": 38.758255,
-        "lng": -121.298361
-      },
-      "type": "comedy",
-      "tags": [
-        "comedy"
-      ],
-      "url": "https://www.atthegrounds.com/event/shadow-pack-promotions-ikf-point-muay-thai/",
-      "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/05/Featured-Images-ATG-14.png",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.552Z",
-      "source": "at-the-grounds",
-      "confidence": 1
-    },
-    {
-      "id": "evt-1b258d9f",
-      "title": "Live Music Jam Session",
-      "date": "2026-12-13T00:00:00-08:00",
-      "startTime": "",
-      "venue": {
-        "name": "Mindscape Fermentations",
-        "address": "5424 Crossings Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://mindscape-fermentations.com/events/",
-        "phone": "(530) 820-4330",
-        "lat": 38.799853,
-        "lng": -121.203275
-      },
-      "type": "music",
-      "tags": [
-        "music"
-      ],
-      "url": "https://mindscape-fermentations.com/events/live-music-jam-session-888-945-466-721-925-529-440-944-874-888-219-573-121-835-364-716-581-214-245-843-810-874-114-354-537-364/",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.276Z",
-      "source": "mindscape-fermentations",
-      "confidence": 0.8
-    },
-    {
-      "id": "evt-5f4c2212",
-      "title": "TRIVIA NIGHT",
-      "date": "2026-12-13T00:00:00-08:00",
-      "startTime": "",
-      "venue": {
-        "name": "Mindscape Fermentations",
-        "address": "5424 Crossings Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://mindscape-fermentations.com/events/",
-        "phone": "(530) 820-4330",
-        "lat": 38.799853,
-        "lng": -121.203275
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527/",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.276Z",
-      "source": "mindscape-fermentations",
-      "confidence": 0.8
-    },
-    {
-      "id": "evt-d6e7d534",
-      "title": "Señor Burger",
-      "date": "2026-12-13T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "food",
-      "tags": [
-        "food"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.753Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-63245894",
-      "title": "Remedy Supply Co. @ Lincoln Farmer’s Market",
-      "description": "Our sister boutique coffee roasting company, Remedy Supply Co., has a booth every week, offering a selection of their great coffees. From staple blends and unique single origins to instant coffee and cold brew concentrate—they aim to connect our community with coffee. One cup at a time. 3111 Lincoln Newcastle Hwy Lincoln, CA 95648 RemedySupplyCo.com @remedysupply.co",
-      "date": "2026-12-13T00:00:00-08:00",
-      "startTime": "1:00 AM",
-      "endTime": "5:00 AM",
-      "venue": {
-        "name": "The Pour Choice",
-        "address": "177 Sacramento St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://thepourchoice.com/events/",
-        "lat": 38.895019,
-        "lng": -121.07801
-      },
-      "type": "beer",
-      "tags": [
-        "beer"
-      ],
-      "url": "https://thepourchoice.com/event/lincoln-farmers-market/",
-      "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/lincoln.png",
-      "price": "0",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.056Z",
-      "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-364dc003",
-      "title": "On Stage with The Nitwits",
-      "description": "Introducing The Nitwits, a powerhouse cover band dedicated to keeping the spirit of classic rock and 80’s pop alive! With Bryan shredding on the lead guitar, Bobby laying down the funky bass lines, Beth adding layers of lush soundscapes on keyboards, Lynda belting out iconic vocals, Eric bringing the rhythm guitar and soulful vocals, and Caleb keeping the beat on drums, this band is a force to be reckoned with. But The Nitwits are more than just a group of talented musicians – they are a tribute to a dear friend who left this world too soon. With each performance, they honor his memory and his love for music. What sets The Nitwits apart is their commitment to giving back. They donate the majority of their earnings to the Mr. Holland’s Opus Foundation, ensuring that future generations have access to music education and opportunities. So when you rock out with The Nitwits, you’re not just enjoying great music – you’re making a difference. Join The Nitwits on a journey through the greatest hits of decades past, and experience the magic of music that transcends time. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-13T14:00:00-08:00",
-      "startTime": "2:00 PM",
-      "endTime": "5:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-the-nitwits-2/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/10/High-Hand-Brewery-Music-Nitwits-2.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.004Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-ba4fc5bf",
-      "title": "Spirit Week: Holiday Pajama Day",
-      "description": "Holiday pajama day!",
-      "date": "2026-12-13T16:00:00-08:00",
-      "venue": {
-        "name": "Penryn School / Penryn PTC",
-        "address": "2001 Taylor Rd",
-        "city": "Penryn",
-        "state": "CA",
-        "zip": "95663",
-        "url": "https://www.penrynptc.com/calendar",
-        "lat": 38.851,
-        "lng": -121.1858
-      },
-      "type": "special",
-      "tags": [
-        "special"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.485Z",
-      "source": "penryn-ptc",
-      "confidence": 0.75
-    },
-    {
-      "id": "evt-e58c60bd",
-      "title": "Doggiestyle Hot Dogs",
-      "date": "2026-12-14T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "food",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-c0d26a7f",
-      "title": "4th Annual Ugly Sweater Party featuring Santa Dude",
-      "description": "SANTA'S COMING BACK TO CROOKED LANE! We're bringing back one of our favorite holiday traditions for the 4th Annual Ugly Sweater Party, and you better believe we're getting festive! Dust off that tacky Christmas sweater, grab your friends, and join us for an evening of holiday fun! Santa Dude will be making an appearance from 5–8PM! Auburn Winds Big Band takes the stage from 6–8PM, playing all your favorite Christmas classics. Get ready for some holiday toe-tapping! And because it's Taco Tuesday, Maria's Mexican Tacos will be here serving up all the good stuff! Ugly sweaters, Christmas tunes, tacos, cold beer and a visit from Santa Dude? Sounds like a pretty perfect holiday party to us! Wear your ugliest Christmas sweater and come get your holiday cheer on! (Recurring: Does not Repeat)",
-      "date": "2026-12-14T16:00:00-08:00",
-      "startTime": "05:00 PM - 08:00 PM",
-      "venue": {
-        "name": "Crooked Lane Brewing",
-        "address": "536 Grass Valley Hwy",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://crookedlanebrewing.com/auburn-crooked-lane-brewing-company-events",
-        "phone": "(530) 878-7848",
-        "lat": 38.909827,
-        "lng": -121.077143
-      },
-      "type": "food",
-      "tags": [
-        "food",
-        "beer",
-        "paint",
-        "workshop",
-        "special",
-        "tuesday"
-      ],
-      "imageUrl": "https://static.spotapps.co/spots/9f/4f19b8e57e4b6197fbc1e5992c3110/w926",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:25.607Z",
-      "source": "crooked-lane-brewing",
-      "confidence": 0.95
-    },
     {
       "id": "evt-dbe936d6",
       "title": "Spirit Week: Twisted Tuesday",
@@ -1197,7 +40,7 @@
         "tuesday"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -1220,7 +63,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -1245,7 +88,7 @@
         "food"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.388Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1274,7 +117,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/roseville.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.056Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -1299,7 +142,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437244",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.234Z",
+      "scrapedAt": "2026-12-15T06:29:58.794Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1324,7 +167,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
+      "scrapedAt": "2026-12-15T06:30:00.914Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -1352,40 +195,9 @@
       ],
       "url": "https://placer.libcal.com/event/15985590",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
+      "scrapedAt": "2026-12-15T06:30:00.914Z",
       "source": "placer-library-rocklin",
       "confidence": 1
-    },
-    {
-      "id": "evt-f9709ffc",
-      "title": "Paint & Sip Holiday Highland Cow",
-      "description": "Holiday Highland Cow Paint & SipSomebody put this Highland cow in charge of the Christmas lights. One look at those horns and you can see how that went. 🍻Join us at Crooked Lane for a holiday paint night with a shaggy copper-haired cow, a big peachy nose, and a string of vintage Christmas bulbs tangled from horn to horn. Grab your favorite brew and I’ll show you how to layer those swoopy bangs and make each bulb look like it’s glowing. The best part? Those bangs cover both eyes. You’re welcome. 😉tickets: https://sips.art/products/mooey-bright-crooked-lane-weds-december-16th-5-30pGo full retro rainbow, keep it classic red and green, or give your cow the pink holiday lights you’ve always wanted. First-timers are welcome, and all painting supplies and step-by-step instruction are included. Drinks and food are available for purchase from Crooked Lane.Seats are limited. Round up your herd and snag a spot! 🎨🍺🎨 What’s Included: • Step-by-step instruction — beginners absolutely welcome! • All painting supplies included • Your own finished canvas to take home • Food and drinks available for purchase at Crooked Lane • A relaxed and fun evening of painting, sipping & treating yourself to a creative escapeCome with friends, make it a date night, or fly solo and meet some fellow creative people. Those horns maybe can hold one more light, but Crooked Lane only has so many seats. Grab a friend and snag your tickets early, before this one sells out! 🎄🍻 (Recurring: Does not Repeat)",
-      "date": "2026-12-15T16:00:00-08:00",
-      "startTime": "05:30 PM - 08:30 PM",
-      "venue": {
-        "name": "Crooked Lane Brewing",
-        "address": "536 Grass Valley Hwy",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://crookedlanebrewing.com/auburn-crooked-lane-brewing-company-events",
-        "phone": "(530) 878-7848",
-        "lat": 38.909827,
-        "lng": -121.077143
-      },
-      "type": "food",
-      "tags": [
-        "food",
-        "beer",
-        "paint",
-        "workshop",
-        "special"
-      ],
-      "imageUrl": "https://static.spotapps.co/spots/1f/3dd394c15a44dca545629f60bd8815/w926",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:25.607Z",
-      "source": "crooked-lane-brewing",
-      "confidence": 0.95
     },
     {
       "id": "evt-88e23522",
@@ -1407,7 +219,7 @@
         "special"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
+      "scrapedAt": "2026-12-15T06:29:57.954Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -1432,7 +244,7 @@
         "trivia"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.388Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1455,7 +267,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.388Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1480,7 +292,7 @@
         "trivia"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.388Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1507,7 +319,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437324",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.794Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1532,7 +344,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/GraniteBay/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -1559,7 +371,7 @@
       ],
       "url": "https://placer.libcal.com/calendar/Rocklin/ToddlerTime",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
+      "scrapedAt": "2026-12-15T06:30:00.914Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -1586,7 +398,7 @@
       ],
       "url": "https://placer.libcal.com/calendar/GraniteBay/BookClub",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -1611,7 +423,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437401",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.794Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1635,39 +447,9 @@
         "special"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
+      "scrapedAt": "2026-12-15T06:29:57.954Z",
       "source": "penryn-ptc",
       "confidence": 0.85
-    },
-    {
-      "id": "evt-d6e129bb",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band Contraband",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band Contraband to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-16T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-37/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.004Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
     },
     {
       "id": "evt-de48a0b9",
@@ -1691,7 +473,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/music-bingo-999-359-310-753-847-455-774-442-615-129-181-498-677-525-896-674-283-601-278-786-611-856-839-986-831-474-307-980-318-364-878-863-788-944-499-393-714-735-568-532-508-674/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.277Z",
+      "scrapedAt": "2026-12-15T06:29:29.855Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -1714,7 +496,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.388Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1741,7 +523,7 @@
       ],
       "url": "https://placer.libcal.com/calendar/GraniteBay/ToddlerTime",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -1766,38 +548,31 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.020Z",
+      "scrapedAt": "2026-12-15T06:30:00.914Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
     {
-      "id": "evt-687f51f6",
-      "title": "Live Music with Patrick Walsh",
-      "description": "Family friendly free live music every Friday night! (Recurring: Does not Repeat)",
+      "id": "evt-22e52cdd",
+      "title": "Spirit Week: Santas vs. Grinches",
+      "description": "Santas (girls wear red) versus Grinches (boys wear green). Friendly spirit competition day!",
       "date": "2026-12-17T16:00:00-08:00",
-      "startTime": "05:00 PM - 08:00 PM",
       "venue": {
-        "name": "Crooked Lane Brewing",
-        "address": "536 Grass Valley Hwy",
-        "city": "Auburn",
+        "name": "Penryn School / Penryn PTC",
+        "address": "2001 Taylor Rd",
+        "city": "Penryn",
         "state": "CA",
-        "zip": "95603",
-        "url": "https://crookedlanebrewing.com/auburn-crooked-lane-brewing-company-events",
-        "phone": "(530) 878-7848",
-        "lat": 38.909827,
-        "lng": -121.077143
+        "zip": "95663",
+        "url": "https://www.penrynptc.com/calendar",
+        "lat": 38.851,
+        "lng": -121.1858
       },
-      "type": "music",
-      "tags": [
-        "music",
-        "for-kids",
-        "friday"
-      ],
-      "imageUrl": "https://static.spotapps.co/spots/a2/a8585ee4094bd5bb5cda8213bd8f14/w926",
+      "type": "other",
+      "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:25.607Z",
-      "source": "crooked-lane-brewing",
-      "confidence": 0.95
+      "scrapedAt": "2026-12-15T06:29:57.954Z",
+      "source": "penryn-ptc",
+      "confidence": 0.85
     },
     {
       "id": "evt-cbad4c36",
@@ -1819,31 +594,9 @@
         "special"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.485Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.75
-    },
-    {
-      "id": "evt-22e52cdd",
-      "title": "Spirit Week: Santas vs. Grinches",
-      "description": "Santas (girls wear red) versus Grinches (boys wear green). Friendly spirit competition day!",
-      "date": "2026-12-17T16:00:00-08:00",
-      "venue": {
-        "name": "Penryn School / Penryn PTC",
-        "address": "2001 Taylor Rd",
-        "city": "Penryn",
-        "state": "CA",
-        "zip": "95663",
-        "url": "https://www.penrynptc.com/calendar",
-        "lat": 38.851,
-        "lng": -121.1858
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
-      "source": "penryn-ptc",
-      "confidence": 0.85
     },
     {
       "id": "evt-105b8010",
@@ -1864,8 +617,31 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
+      "confidence": 0.85
+    },
+    {
+      "id": "evt-fbda3697",
+      "title": "Fowler Ranch hosts a weekly cornhole competition open to anyone.",
+      "date": "2026-12-17T22:29:16-08:00",
+      "startTime": "6:00pm",
+      "venue": {
+        "name": "Fowler Ranch",
+        "address": "3111 Lincoln Newcastle Hwy",
+        "city": "Lincoln",
+        "state": "CA",
+        "zip": "95648",
+        "url": "https://www.fowlerranch.com/entertainment",
+        "lat": 38.886578,
+        "lng": -121.236461
+      },
+      "type": "other",
+      "tags": [],
+      "isRecurring": true,
+      "recurringPattern": "weekly:thursday",
+      "scrapedAt": "2026-12-15T06:29:16.686Z",
+      "source": "fowler-ranch",
       "confidence": 0.85
     },
     {
@@ -1887,9 +663,35 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.388Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
+    },
+    {
+      "id": "evt-b3405fc9",
+      "title": "TK-3rd Pancake Breakfast",
+      "description": "Join with Google Meet: https://meet.google.com/zkn-nbpb-bqw Or dial: (US) +1 475-549-0471 PIN: 585730047# More phone numbers: https://tel.meet/zkn-nbpb-bqw?pin=2405459342186&hs=7 Learn more about Meet at: https://support.google.com/a/users/answer/9282720",
+      "date": "2026-12-18T08:20:00-08:00",
+      "startTime": "8:20 AM",
+      "endTime": "11:30 AM",
+      "venue": {
+        "name": "Penryn School / Penryn PTC",
+        "address": "2001 Taylor Rd",
+        "city": "Penryn",
+        "state": "CA",
+        "zip": "95663",
+        "url": "https://www.penrynptc.com/calendar",
+        "lat": 38.851,
+        "lng": -121.1858
+      },
+      "type": "workshop",
+      "tags": [
+        "workshop"
+      ],
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:29:57.954Z",
+      "source": "penryn-ptc",
+      "confidence": 0.95
     },
     {
       "id": "evt-954fa79b",
@@ -1914,45 +716,39 @@
       ],
       "url": "https://placer.libcal.com/event/16047472",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.914Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
     {
-      "id": "evt-514b3542",
-      "title": "On Stage with Tom and the Broken Hearts",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Tom and the Broken Hearts. Experience the unforgettable sound of Tom Petty brought to life by Tom and the Broken Hearts, a high-energy tribute band dedicated to honoring one of rock’s greatest icons. With spot-on renditions of Petty’s classics like Free Fallin’, American Girl, Refugee, Learning to Fly, and many more, this band captures the heartland spirit and timeless magic of Tom Petty and the Heartbreakers. Led by front man Tom Moore on guitar, harmonica, and vocals, the band delivers an authentic show complete with the same instruments and arrangements that made Petty’s music legendary. You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-18T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
+      "id": "evt-d86c6fec",
+      "title": "Fowler Ranch presents a weekly Trivia competition hosted by Brain Freeze! Come out and win some prizes!",
+      "date": "2026-12-18T22:29:16-08:00",
+      "startTime": "6:00pm",
       "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
+        "name": "Fowler Ranch",
+        "address": "3111 Lincoln Newcastle Hwy",
+        "city": "Lincoln",
         "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
+        "zip": "95648",
+        "url": "https://www.fowlerranch.com/entertainment",
+        "lat": 38.886578,
+        "lng": -121.236461
       },
-      "type": "music",
+      "type": "trivia",
       "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
+        "trivia"
       ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-tom-and-the-broken-hearts-2/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/01/High-Hand-Brewery-Music-Tom-And-The-Brokern-Hearts.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.004Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
+      "isRecurring": true,
+      "recurringPattern": "weekly:friday",
+      "scrapedAt": "2026-12-15T06:29:16.687Z",
+      "source": "fowler-ranch",
+      "confidence": 0.85
     },
     {
       "id": "evt-39b1df7a",
       "title": "2026 WCVBA Girls Jamboree",
-      "description": "The WCVBA Girls Jamboree will be held @the Grounds in the Roebbelen Center on December 19-20, 2026. Spectator ticket link coming soon. Admission is charged for all spectators over 12 years old. Daily passes are $15 purchased online in advance. Two day passes purchased in advance are $25. Spectators can pay with cash at the door or through the payment portal on the day of the event. First Responders, Active Military and Seniors 65+ with ID are eligible for a discounted rate of $10. These can only be purchased onsite with cash and must show identification. Children under the age of 12 are free. @the Grounds Parking: $15 Hotel Information",
+      "description": "The WCVBA Girls Jamboree will be held @the Grounds in the Roebbelen Center on December 19-20, 2026. Purchase spectator tickets here . Admission is charged for all spectators over 12 years old. Daily passes are $15 purchased online in advance. Two day passes purchased in advance are $25. Spectators can pay with cash at the door or through the payment portal on the day of the event. First Responders, Active Military and Seniors 65+ with ID are eligible for a discounted rate of $10. These can only be purchased onsite with cash and must show identification. Children under the age of 12 are free. @the Grounds Parking: $15 Hotel Information",
       "date": "2026-12-19T00:00:00-08:00",
       "startTime": "12:00 AM",
       "endTime": "11:59 PM",
@@ -1973,7 +769,7 @@
       "url": "https://www.atthegrounds.com/event/wcvba-girls-jamboree/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/07/Featured-Images-ATG-3-17.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.552Z",
+      "scrapedAt": "2026-12-15T06:27:47.737Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -2000,7 +796,7 @@
       ],
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.925Z",
+      "scrapedAt": "2026-12-15T06:27:47.966Z",
       "source": "auburn-sra",
       "confidence": 1
     },
@@ -2025,7 +821,7 @@
         "food"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -2054,7 +850,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/auburn.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.056Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -2082,7 +878,7 @@
       ],
       "url": "https://placer.libcal.com/event/16218160",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2110,39 +906,9 @@
         "friday"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.485Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.95
-    },
-    {
-      "id": "evt-34226e34",
-      "title": "On Stage with Garden Groove – A Sublime Tribute",
-      "description": "Garden Groove is a Northern California Sublime tribute band that blends reggae, ska, punk, and hip-hop into an explosive, high-energy stage show. Known for packing venues, casinos, and major festivals—including the Arizona State Fair, Reno River Festival, Dry Diggins Festival, and Garden Amphitheater—they deliver an authentic concert experience that keeps crowds dancing from start to finish. You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-19T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-garden-groove-a-sublime-tribute/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/11/High-Hand-Brewery-Music-Garden-Groove.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.004Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
     },
     {
       "id": "evt-0ade12ea",
@@ -2166,7 +932,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527-893/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.277Z",
+      "scrapedAt": "2026-12-15T06:29:29.855Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -2191,7 +957,7 @@
         "food"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -2220,40 +986,8 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/lincoln.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.056Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-5bebb2d9",
-      "title": "Kitty O’Neal’s Christmas Bash Benefiting Stand Up Placer",
-      "description": "Join us at High-Hand for Kitty O’Neal’s Christmas Bash, a special holiday benefit concert supporting the Stand Up Placer ! Enjoy a full lineup of live performances by Skyler’s Pool, Kitty & the Chain Gang, and the Deeper Cuts, with special guest stars Pat Walsh and Pat Martin. Gather the family under our sparkling holiday lights and celebrate the season for a great cause. Santa Claus will also be stopping by—so bring your camera or phone to snap your own festive photos and memories with the big guy while you enjoy the show! You can learn more about Stand Up Placer clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-20T14:00:00-08:00",
-      "startTime": "2:00 PM",
-      "endTime": "6:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "paint",
-        "workshop",
-        "special",
-        "for-kids"
-      ],
-      "url": "https://www.highhandnursery.com/event/kitty-oneals-christmas-bash-benefiting-stand-up-placer/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/11/High-Hand-Brewery-Music-Kitty-Oneals-Christmas-Bash.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.004Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -2276,7 +1010,7 @@
         "special"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.487Z",
+      "scrapedAt": "2026-12-15T06:29:57.954Z",
       "source": "penryn-ptc",
       "confidence": 0.75
     },
@@ -2303,7 +1037,7 @@
       ],
       "url": "https://placer.libcal.com/event/17817411",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.794Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2326,7 +1060,7 @@
       "type": "food",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.754Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -2360,7 +1094,7 @@
       "url": "https://www.bluelinearts.org/event/winter-workshop-l-handmade-holiday-frames-cards",
       "imageUrl": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-l-Handmade-Holiday-Frames-Handmade-Cards.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:23.421Z",
+      "scrapedAt": "2026-12-15T06:27:49.969Z",
       "source": "blue-line-arts",
       "confidence": 1
     },
@@ -2385,7 +1119,7 @@
         "food"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -2414,7 +1148,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/roseville.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.056Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -2447,7 +1181,7 @@
       "url": "https://www.bluelinearts.org/event/winter-workshop-ll-tote-bags-handmade-cards",
       "imageUrl": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-ll-Tote-Bags-Handmade-Cards.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:23.421Z",
+      "scrapedAt": "2026-12-15T06:27:49.969Z",
       "source": "blue-line-arts",
       "confidence": 1
     },
@@ -2472,7 +1206,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437245",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2497,7 +1231,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2522,7 +1256,7 @@
         "trivia"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -2545,7 +1279,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -2570,7 +1304,7 @@
         "trivia"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -2603,7 +1337,7 @@
       "url": "https://www.bluelinearts.org/event/winter-workshop-lll-trinket-box-handmade-cards",
       "imageUrl": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-lll-Trinket-Box-Handmade-Cards.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:23.421Z",
+      "scrapedAt": "2026-12-15T06:27:49.969Z",
       "source": "blue-line-arts",
       "confidence": 1
     },
@@ -2630,7 +1364,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437325",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2655,7 +1389,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/GraniteBay/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2682,7 +1416,7 @@
       ],
       "url": "https://placer.libcal.com/calendar/Rocklin/ToddlerTime",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2709,38 +1443,8 @@
       ],
       "url": "https://placer.libcal.com/event/17437425",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-bb6c10c1",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band J’s Place",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band “J’s Place” to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-23T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-32/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.004Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -2766,7 +1470,7 @@
       ],
       "url": "https://placer.libcal.com/calendar/GraniteBay/ToddlerTime",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2791,7 +1495,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2816,7 +1520,7 @@
         "food"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -2845,7 +1549,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/auburn.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.057Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -2870,66 +1574,9 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17693434",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
       "confidence": 1
-    },
-    {
-      "id": "evt-bc7fafba",
-      "title": "On Stage with Bananafish — Let the Good Times Roll",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Bananafish. Get ready to hit the dance floor! Serving up a high-energy mix of the ultimate rock and pop cover hits, Sacramento-area favorite Bananafish pays tribute to the classic dance-rock anthems that have kept generations moving for decades. Fronted by powerhouse vocalist Jimmy Oliver and backed by a razor-sharp rhythm section, this dynamic three-piece powerhouse is on a strict mission to keep you drinking, dancing, and smiling all night long. From timeless rock ‘n’ roll classics to driving pop-rock favorites, Bananafish delivers a massive, party-starting setlist guaranteed to pack the house and keep the crowd moving. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-26T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-bananafish-let-the-good-times-roll-2/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/12/High-Hand-Brewery-Music-Bananafish-2.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.005Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-fd55e6db",
-      "title": "Live Music Jam Session",
-      "date": "2026-12-27T00:00:00-08:00",
-      "startTime": "",
-      "venue": {
-        "name": "Mindscape Fermentations",
-        "address": "5424 Crossings Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://mindscape-fermentations.com/events/",
-        "phone": "(530) 820-4330",
-        "lat": 38.799853,
-        "lng": -121.203275
-      },
-      "type": "music",
-      "tags": [
-        "music"
-      ],
-      "url": "https://mindscape-fermentations.com/events/live-music-jam-session-888-945-466-721-925-529-440-944-874-888-219-573-121-835-364-716-581-214-245-843-810-874-114-354-537-364-805/",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.277Z",
-      "source": "mindscape-fermentations",
-      "confidence": 0.8
     },
     {
       "id": "evt-bf8cc2ec",
@@ -2953,7 +1600,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527-893-591/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.277Z",
+      "scrapedAt": "2026-12-15T06:29:29.855Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -2978,7 +1625,7 @@
         "food"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -3007,38 +1654,8 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/lincoln.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.057Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-fed8749e",
-      "title": "On Stage with Wreckless Abandon",
-      "description": "Get ready for a high-energy afternoon at the brewery with The Wreckless Abandon! Delivering a crowd-pleasing mix of popular rock ‘n’ roll anthems and upbeat dance hits, they bring the ultimate party soundtrack for grabbing a cold craft pint, hitting the dance floor, and singing along with friends. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-27T14:00:00-08:00",
-      "startTime": "2:00 PM",
-      "endTime": "5:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-wreckless-abandon/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/12/High-Hand-Brewing-Company-The-Wreckless-Abandon.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.005Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -3060,9 +1677,37 @@
       "type": "food",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
+    },
+    {
+      "id": "evt-2cb3cc4b",
+      "title": "New Year's Celebration Storytime at the Auburn Library",
+      "description": "Let's sing, dance, and read our way into the new year! Children from newborn to 5 years old and their families are invited to dress up in their fanciest outfits and join us for our New Year's Celebration Storytime! No Registration Required",
+      "date": "2026-12-28T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "special",
+      "tags": [
+        "special",
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/17437088",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
     },
     {
       "id": "evt-77b3f6d9",
@@ -3085,7 +1730,7 @@
         "food"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -3114,7 +1759,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/roseville.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.057Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -3139,7 +1784,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437246",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3164,7 +1809,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3189,7 +1834,7 @@
         "trivia"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -3212,7 +1857,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -3237,7 +1882,7 @@
         "trivia"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -3264,8 +1909,36 @@
       ],
       "url": "https://placer.libcal.com/event/17437326",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-3ecf199b",
+      "title": "2027 New Year's Celebration Storytime at the Rocklin Library",
+      "description": "Let's sing, dance, and read our way into the new year! Children from newborn to 5 years old and their families are invited to dress up in their fanciest outfits and join us for our New Year's Celebration Storytime! No Registration Required",
+      "date": "2026-12-30T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Rocklin",
+        "address": "4890 Granite Dr",
+        "city": "Rocklin",
+        "state": "CA",
+        "zip": "95677",
+        "url": "https://placer.libcal.com/calendar/rocklin",
+        "lat": 38.789203,
+        "lng": -121.225991
+      },
+      "type": "special",
+      "tags": [
+        "special",
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/16047528",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
+      "source": "placer-library-rocklin",
       "confidence": 1
     },
     {
@@ -3289,7 +1962,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/GraniteBay/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.941Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -3316,38 +1989,8 @@
       ],
       "url": "https://placer.libcal.com/calendar/Rocklin/ToddlerTime",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-107f8098",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. Each week will also feature a guest band to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-30T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew/2026-12-30/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.005Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -3374,7 +2017,7 @@
       "url": "https://www.omakaseporfavor.com/events-2/new-years-eve-dinner",
       "imageUrl": "https://images.squarespace-cdn.com/content/v1/62c5e419ba47737d0a58abda/a60da967-cb76-49de-baf5-192a26e26baa/NIght%2Bwave%2B1.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:17.119Z",
+      "scrapedAt": "2026-12-15T06:29:56.810Z",
       "source": "omakase-por-favor",
       "confidence": 0.9
     },
@@ -3401,7 +2044,7 @@
       ],
       "url": "https://placer.libcal.com/calendar/GraniteBay/ToddlerTime",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.942Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -3426,70 +2069,8 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-00ef8671",
-      "title": "On Stage New Year’s Eve with Bad Cat",
-      "description": "Sacramento’s high-energy, brassy classic rock powerhouse Bad Cat returns to High-Hand to ring in the New Year. This nine-piece band blends classic rock and blues with a California Delta fusion flair, delivering a big, dance-floor-ready sound powered by dual guitars, tight rhythm, strong vocals, and a blazing four-piece horn section. Expect sing-along hits, anthems, and deep cuts from icons like the Allman Brothers, The Blues Brothers, The Doobie Brothers, Lynyrd Skynyrd, Stevie Wonder, Santana, and Bruce Springsteen, played with pure party energy for a nonstop New Year’s Eve groove. You can learn more about them by clicking here to visit their webpage . Only guests 21 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-31T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "8:45 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-bad-cat-2/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/11/High-Hand-Brewery-Music-Bad-Cat-2-1.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.005Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-f5efa83b",
-      "title": "On Stage New Year’s Eve with Victori",
-      "description": "Get ready for a night of great music, craft beer, and nonstop fun at High-Hand Brewery! Victori brings an electrifying mix of classic rock, pop, funk, R&B, and dance favorites that span the decades. From timeless sing-alongs to today’s party hits, their dynamic performance is packed with the songs you know and love, making it nearly impossible to stay in your seat. Whether you’re gathering with friends, enjoying dinner and drinks, or spending the evening on the dance floor, Victori delivers an unforgettable night of live entertainment. Grab a pint, bring your dancing shoes, and join us for another fantastic evening at High-Hand Brewery! You can learn more about them by clicking here to visit their Facebook page . Only guests 21 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-31T21:30:00-08:00",
-      "startTime": "9:30 PM",
-      "endTime": "12:30 AM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "food",
-        "beer",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-victori-4/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/07/High-Hand-Brewery-Music-Victori.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.005Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -3516,39 +2097,8 @@
       ],
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.925Z",
+      "scrapedAt": "2026-12-15T06:27:47.967Z",
       "source": "auburn-sra",
-      "confidence": 1
-    },
-    {
-      "id": "evt-828d9ca9",
-      "title": "On Stage with Static Sugar",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Static Sugar. SThis band brings a high-energy mix of rock and pop hits spanning generations, delivering a dance-ready set packed with crowd favorites and powerhouse vocals. With tight musicianship and a polished stage presence, this Sacramento-area band keeps the party going all night—perfect for anyone looking to sing along, hit the dance floor, and enjoy a fun, feel-good live show. You can learn more about them by clicking here to visit their Facebook page . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-01T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-static-sugar-2/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/03/High-Hand-Brewery-Music-Static-Sugar.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.005Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -3575,7 +2125,7 @@
       "url": "https://www.atthegrounds.com/event/redwood-rumble-3/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/07/Featured-Images-ATG-35.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.552Z",
+      "scrapedAt": "2026-12-15T06:27:47.737Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -3604,7 +2154,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.925Z",
+      "scrapedAt": "2026-12-15T06:27:47.967Z",
       "source": "auburn-sra",
       "confidence": 1
     },
@@ -3627,7 +2177,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:16.755Z",
+      "scrapedAt": "2026-12-15T06:29:56.389Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -3656,7 +2206,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/auburn.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.057Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -3684,9 +2234,35 @@
       ],
       "url": "https://placer.libcal.com/event/17763607",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.942Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
+    },
+    {
+      "id": "evt-0a202269",
+      "title": "TRIVIA NIGHT",
+      "date": "2027-01-03T00:00:00-08:00",
+      "startTime": "",
+      "venue": {
+        "name": "Mindscape Fermentations",
+        "address": "5424 Crossings Dr",
+        "city": "Rocklin",
+        "state": "CA",
+        "zip": "95677",
+        "url": "https://mindscape-fermentations.com/events/",
+        "phone": "(530) 820-4330",
+        "lat": 38.799853,
+        "lng": -121.203275
+      },
+      "type": "trivia",
+      "tags": [
+        "trivia"
+      ],
+      "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527-893-591-781/",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:29:29.856Z",
+      "source": "mindscape-fermentations",
+      "confidence": 0.8
     },
     {
       "id": "evt-f9e238fe",
@@ -3713,38 +2289,8 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/lincoln.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:29.057Z",
+      "scrapedAt": "2026-12-15T06:30:03.422Z",
       "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-d64f3de6",
-      "title": "On Stage with Spiral Sunset",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Spiral Sunset. Spiral Sunset band is flippin some fresh spins on your favorite rock and pop sounds, infusing them with fresh energy. Get ready to experience a dynamic blend of classic hits and contemporary flair that will have you singing along and dancing all night long! Spiral Sunset features Matthew Peak on Bass and vocals, Gia Shukair lead vocals, Adrian Carrera lead guitar, and Jeff Wax on drums. You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-03T14:00:00-08:00",
-      "startTime": "2:00 PM",
-      "endTime": "5:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-spiral-sunset-2/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/05/High-Hand-Brewery-Music-Spiral-Sunset.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.005Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -3770,7 +2316,7 @@
       ],
       "url": "https://placer.libcal.com/event/17770884",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3795,7 +2341,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437247",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3822,38 +2368,8 @@
       ],
       "url": "https://placer.libcal.com/event/17437327",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-fda3fc64",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band The Good Stuff",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band “The Good Stuff” to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-06T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-35/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.005Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -3878,7 +2394,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/music-bingo-999-359-310-753-847-455-774-442-615-129-181-498-677-525-896-674-283-601-278-786-611-856-839-986-831-474-307-980-318-364-878-863-788-944-499-393-714-735-568-532-508-674-476/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:50.277Z",
+      "scrapedAt": "2026-12-15T06:29:29.856Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -3901,38 +2417,9 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.487Z",
+      "scrapedAt": "2026-12-15T06:29:57.954Z",
       "source": "penryn-ptc",
       "confidence": 0.85
-    },
-    {
-      "id": "evt-250287c7",
-      "title": "On Stage with The Frat Boys",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by The Frat Boys. They are a Rocklin, CA based band playing Vintage Rock and Roll music from the 50s/60s/70s. Composed of five accomplished musicians, the Frat Boys have been making a grand entrance into the Greater Sacramento music scene, covering favorites from Elvis, Chuck Berry, Beatles, Rolling Stones and Kinks to Eagles, Free, Bad Company and Aerosmith … and more. A high-energy performance dance band, the Frat Boys Rock the House! Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-08T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-the-frat-boys-6/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewery-The-Frat-Boys.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
     },
     {
       "id": "evt-5ceeb479",
@@ -3956,71 +2443,61 @@
       "url": "https://www.atthegrounds.com/event/wcvba-sactown-showdown-2/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/09/Featured-Images-ATG-3.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.553Z",
+      "scrapedAt": "2026-12-15T06:27:47.737Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
     {
-      "id": "evt-270489ce",
-      "title": "On Stage with Mullet Mechanix",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Mullet Mechanix. Power up your flux capacitor and ride the space-time continuum to a totally awesome throwback party! The Mullet Mechanix are all tuned up and ready to lay some rubber on a thrill ride through the decade of the 1980’s. So revvv up your otherwise idle life with a nitrous fueled catalog of the bigget smash hits. Be sure to grab your de-greaser and let your mullet fly, as we take a trip through a musical decade like no other. You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-09T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
+      "id": "evt-0baafc68",
+      "title": "Live Music Jam Session",
+      "date": "2027-01-10T00:00:00-08:00",
+      "startTime": "",
       "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
+        "name": "Mindscape Fermentations",
+        "address": "5424 Crossings Dr",
+        "city": "Rocklin",
         "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
+        "zip": "95677",
+        "url": "https://mindscape-fermentations.com/events/",
+        "phone": "(530) 820-4330",
+        "lat": 38.799853,
+        "lng": -121.203275
       },
       "type": "music",
       "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
+        "music"
       ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-mullet-mechanix-4/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/12/High-Hand-Brewery-Music-Mullet-Mechanix.jpg",
+      "url": "https://mindscape-fermentations.com/events/live-music-jam-session-888-945-466-721-925-529-440-944-874-888-219-573-121-835-364-716-581-214-245-843-810-874-114-354-537-364-805/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
+      "scrapedAt": "2026-12-15T06:29:29.856Z",
+      "source": "mindscape-fermentations",
+      "confidence": 0.8
     },
     {
-      "id": "evt-5f2d74c3",
-      "title": "On Stage with Legal Addiction",
-      "description": "Get ready to rock as Sacramento’s own Legal Addiction takes the brewery stage for a night of high-octane live music! This premier four-piece party band is bringing their legendary, high-energy setlist packed with the absolute best of Classic Rock, 80s pop anthems, and Country hits that are guaranteed to get you out of your seat. From timeless tracks by the Beatles and CCR to driving guitar riffs from ZZ Top and AC/DC, they deliver a crowd-pleasing show that will have you hooked from the very first chord. Grab your friends, order a fresh pint of your favorite craft brew, and pull up early to secure a table close to the action for an unforgettable night of great beer and non-stop hits! You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-10T14:00:00-08:00",
-      "startTime": "2:00 PM",
-      "endTime": "5:00 PM",
+      "id": "evt-8ac36fb8",
+      "title": "TRIVIA NIGHT",
+      "date": "2027-01-10T00:00:00-08:00",
+      "startTime": "",
       "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
+        "name": "Mindscape Fermentations",
+        "address": "5424 Crossings Dr",
+        "city": "Rocklin",
         "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
+        "zip": "95677",
+        "url": "https://mindscape-fermentations.com/events/",
+        "phone": "(530) 820-4330",
+        "lat": 38.799853,
+        "lng": -121.203275
       },
-      "type": "music",
+      "type": "trivia",
       "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
+        "trivia"
       ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-legal-addiction/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/10/High-Hand-Brewing-Company-Legal-Addiction.jpg",
+      "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527-893-591-781-804/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
+      "scrapedAt": "2026-12-15T06:29:29.856Z",
+      "source": "mindscape-fermentations",
+      "confidence": 0.8
     },
     {
       "id": "evt-a36a0bc9",
@@ -4042,7 +2519,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.485Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.95
     },
@@ -4067,7 +2544,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437248",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4094,39 +2571,35 @@
       ],
       "url": "https://placer.libcal.com/event/17437328",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.235Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
     {
-      "id": "evt-0015c492",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band Big Machine",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band “Big Machine” to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-13T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
+      "id": "evt-88def64e",
+      "title": "MUSIC BINGO!",
+      "date": "2027-01-14T00:00:00-08:00",
+      "startTime": "",
       "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
+        "name": "Mindscape Fermentations",
+        "address": "5424 Crossings Dr",
+        "city": "Rocklin",
         "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
+        "zip": "95677",
+        "url": "https://mindscape-fermentations.com/events/",
+        "phone": "(530) 820-4330",
+        "lat": 38.799853,
+        "lng": -121.203275
       },
       "type": "music",
       "tags": [
-        "music",
-        "beer",
-        "wednesday"
+        "music"
       ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-34/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
+      "url": "https://mindscape-fermentations.com/events/music-bingo-999-359-310-753-847-455-774-442-615-129-181-498-677-525-896-674-283-601-278-786-611-856-839-986-831-474-307-980-318-364-878-863-788-944-499-393-714-735-568-532-508-674-476-954/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
+      "scrapedAt": "2026-12-15T06:29:29.856Z",
+      "source": "mindscape-fermentations",
+      "confidence": 0.8
     },
     {
       "id": "evt-0492dccb",
@@ -4146,40 +2619,9 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.75
-    },
-    {
-      "id": "evt-c0ea6100",
-      "title": "On Stage with Foreigner Legacy",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by the tribute band Foreigner Legacy. Experience the electrifying energy of Foreigner Legacy as they revive the timeless hits of the legendary rock band, Foreigner. This ensemble of seasoned musicians delivers an unforgettable performance, faithfully recreating classics like “Jukebox Hero,” “I Want To Know What Love Is,” “Cold As Ice,” and “Urgent,” among others. With their high-octane showmanship, Foreigner Legacy transports audiences back to the golden era of the 70s and 80s, immersing them in an exhilarating journey through nearly two decades of radio-dominating hits. Comprised of veteran performers, Foreigner Legacy pays homage to the iconic music that defined a generation. Their concert is a nostalgic celebration of the enduring legacy of Foreigner, captivating audiences with an authentic and electrifying experience that honors the band’s unparalleled contribution to rock music history. Whether you’re a die-hard fan or a newcomer to their sound, Foreigner Legacy promises an evening filled with unforgettable melodies and an infectious energy that will leave you craving more. You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-15T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "workshop",
-        "special"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-foreigner-legacy-6/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/03/High-Hand-Brewery-Music-Foreigner-Legacy.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
     },
     {
       "id": "evt-162d7d1f",
@@ -4206,7 +2648,7 @@
       "url": "https://www.atthegrounds.com/event/norcal-winter-classic-4/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/09/Featured-Images-ATG-3-1.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.553Z",
+      "scrapedAt": "2026-12-15T06:27:47.738Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -4234,68 +2676,8 @@
       ],
       "url": "https://placer.libcal.com/event/16218161",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.942Z",
+      "scrapedAt": "2026-12-15T06:29:59.565Z",
       "source": "placer-library-granite-bay",
-      "confidence": 1
-    },
-    {
-      "id": "evt-f29aa467",
-      "title": "On Stage with the Gen X’ers",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by the Gen X’ers. Get ready to be transported back to the iconic early days of MTV with The Gen X’ers Band! Experience the ultimate nostalgia as they play all your favorite synth-pop, rock, new wave, and even some classic grunge hits. Their electrifying performance and spot-on renditions will have you singing along and reminiscing about the golden era of music videos and unforgettable anthems. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-16T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-the-gen-xers-8/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/07/High-Hand-Brewery-Music-Gen-Xers.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-e031e848",
-      "title": "On Stage with Open Fire",
-      "description": "Hailing from Sacramento and Auburn, Open Fire brings a hard-hitting lineup of iconic rock anthems spanning generations to the High-Hand Brewing Company stage. With powerhouse vocals and driving guitar riffs, they deliver high-energy hits from legends like AC/DC, Journey, Heart, Green Day, and Stone Temple Pilots. Grab a cold pint and get ready to rock! Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-17T14:00:00-08:00",
-      "startTime": "2:00 PM",
-      "endTime": "5:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-open-fire/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/11/High-Hand-Brewing-Company-Open-Fire.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -4319,7 +2701,7 @@
         "special"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.487Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -4347,9 +2729,38 @@
       ],
       "url": "https://placer.libcal.com/event/17817412",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
+    },
+    {
+      "id": "evt-cace0783",
+      "title": "Family Night at Xtreme Craze",
+      "description": "Penryn Elementary PTC is hosting a Family Fun Night at Xtreme Craze Rocklin on Monday, January 18! 🔫 Laser tag 🕹️ Unlimited arcade play 🏰 Airpark admission 🍕 Two slices of pizza 🥤 A soda All of that for just $7 per participant! 🙌 ⏰ 4:30–6:00 PM: Laser tag reserved for TK–3rd grade ⏰ 6:00–8:00 PM: Laser tag open to all grade levels Buy Tickets Here: https://www.zeffy.com/en-US/ticketing/family-xtreme-craze",
+      "date": "2027-01-18T16:30:00-08:00",
+      "startTime": "4:30 PM",
+      "endTime": "8:00 PM",
+      "venue": {
+        "name": "Penryn School / Penryn PTC",
+        "address": "2001 Taylor Rd",
+        "city": "Penryn",
+        "state": "CA",
+        "zip": "95663",
+        "url": "https://www.penrynptc.com/calendar",
+        "lat": 38.851,
+        "lng": -121.1858
+      },
+      "type": "beer",
+      "tags": [
+        "beer",
+        "paint",
+        "for-kids",
+        "monday"
+      ],
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
+      "source": "penryn-ptc",
+      "confidence": 0.95
     },
     {
       "id": "evt-1d5f2955",
@@ -4372,7 +2783,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437249",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4400,7 +2811,7 @@
       ],
       "url": "https://placer.libcal.com/event/17763595",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4427,7 +2838,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437329",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4452,38 +2863,8 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437402",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-1f86ebc4",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band Radio Heavy",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band “Radio Heavy” to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-20T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-33/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -4504,40 +2885,9 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.85
-    },
-    {
-      "id": "evt-ad36f605",
-      "title": "On Stage with the Chicago Steve Comedy Show",
-      "description": "Chicago Steve Comedy Show brings big laughs, craft beer, and a lively crowd together for a free night of live stand-up at High-Hand Brewing Company! Headlined by 50-year comedy veteran “Chicago Steve” Barkley — whose high-energy act, spot-on sound effects, and quick wit have been featured on HBO, Showtime, and A&E — this stacked lineup also features Kerri Pomarolli (The Tonight Show, Dry Bar Comedy), Ron McGehee (NBC’s Last Comic Standing, Comedy Central), and Sacramento-area favorite Bassil Kamas . Join us for an evening of comedy and good vibes. There is no cover charge, so come early when the brewery opens at 3:00 PM to grab a table, order dinner, and enjoy a cold pint before the show kicks off! Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-21T18:30:00-08:00",
-      "startTime": "6:30 PM",
-      "endTime": "8:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "food",
-        "beer",
-        "comedy"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-the-chicago-steve-comedy-show/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/11/High-Hand-Brewing-Company-Comedy-Show.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.006Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
     },
     {
       "id": "evt-fa3998f1",
@@ -4564,39 +2914,8 @@
       "url": "https://www.atthegrounds.com/event/byers-rose-gold-classic-2027/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2025/12/Featured-Images-ATG-3-2.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.553Z",
+      "scrapedAt": "2026-12-15T06:27:47.738Z",
       "source": "at-the-grounds",
-      "confidence": 1
-    },
-    {
-      "id": "evt-0f5ba702",
-      "title": "On Stage with Cougar Adams",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Cougar Adams. Since 2008, Cougar Adams has rocked audiences with their powerful 6-piece tribute to heartland rockers John Cougar Mellencamp and Bryan Adams. Led by KC (Casey Corrigan), whose voice channels the emotion of both legends, the band delivers hits like “Jack and Diane,” “Summer of 69,” and more. Backed by a skilled ensemble, their performances capture the essence of Mellencamp and Adams, making each show a nostalgic journey through time. Don’t miss the chance to experience this soul-penetrating musical homage! You can learn more about them by clicking here to visit their website .",
-      "date": "2027-01-22T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-cougar-adams-5/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/04/High-Hand-Brewery-Music-Cougar-Adams-Band.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.007Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -4620,39 +2939,8 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17693435",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:21.021Z",
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
       "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-64a6ac04",
-      "title": "On Stage with Little Dreamer – Honoring Van Halen",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Little Dreamer. Stop by for a night of electrifying nostalgia as we pay tribute to the iconic music of Van Halen from the David Lee Roth era. From blistering guitar solos to anthemic vocals, immerse yourself in the timeless classics that defined a generation. Whether you’re a die-hard fan or a newcomer to the scene, get ready to rock out and relive the magic of Van Halen in all its glory. Don’t miss this unforgettable celebration of one of the greatest bands in rock history! You can learn more about them by clicking here to visit their Facebook page . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-23T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "workshop",
-        "special"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-little-dreamer-honoring-van-halen-2/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/05/High-Hand-Brewery-Music-Little-Dreamer-2.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.007Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -4676,8 +2964,40 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437250",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-390a3aaf",
+      "title": "Tabernacle Encounter",
+      "description": "A special event presented by Good News Sacramento Church. Step into the story of the Tabernacle! Discover the deeper meaning of the Tabernacle, the Ark of the Covenant, and the promises God revealed through them. Come for a special opportunity to explore the Tabernacle and learn more about the message of the Bible. Bring your family and friends. Everyone is welcome! FREE ADMISSION – TICKET REQUIRED Tuesday, January 26, 2027 12:00 PM – 6:00 PM Ticket Information @the Grounds Parking: $15",
+      "date": "2027-01-26T12:00:00-08:00",
+      "startTime": "12:00 PM",
+      "endTime": "6:00 PM",
+      "venue": {
+        "name": "@the Grounds",
+        "address": "700 Event Center Dr",
+        "city": "Roseville",
+        "state": "CA",
+        "zip": "95678",
+        "url": "https://www.atthegrounds.com/events/",
+        "lat": 38.758255,
+        "lng": -121.298361
+      },
+      "type": "beer",
+      "tags": [
+        "beer",
+        "workshop",
+        "special",
+        "for-kids",
+        "tuesday"
+      ],
+      "url": "https://www.atthegrounds.com/event/tabernacle-encounter/",
+      "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/12/Featured-Images-ATG-3-20.png",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:27:47.738Z",
+      "source": "at-the-grounds",
       "confidence": 1
     },
     {
@@ -4703,7 +3023,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437330",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4730,7 +3050,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437426",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4752,39 +3072,9 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.486Z",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
       "source": "penryn-ptc",
       "confidence": 0.85
-    },
-    {
-      "id": "evt-d084e8c3",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. Each week will also feature a guest band to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-27T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew/2027-01-27/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.007Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
     },
     {
       "id": "evt-b24152da",
@@ -4804,40 +3094,9 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.487Z",
+      "scrapedAt": "2026-12-15T06:29:57.954Z",
       "source": "penryn-ptc",
       "confidence": 0.75
-    },
-    {
-      "id": "evt-1d1c3230",
-      "title": "On Stage with Life in the Fast Lane (Eagles Tribute Band)",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Life in the Fast Lane . Since their debut in 1993, they have earned their place in the music industry as “AMERICA’S MOST AUTHENTIC” Eagles Tribute Band. Performed with enthusiasm, style and conviction, Life in the Fast Lane brilliantly re-creates the harmonic sounds of the legendary Eagles. Blending 5 part harmonies & 3 guitars, Life in the Fast Lane tightly executes the Eagles magical compositions of such songs as Best of My Love, Witchy Woman, Lyin Eyes, The Long Run, and the exquisitely layered Hotel California. For nearly 30 years, Life in the Fast Lane remains one of the most sought after tribute band! You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-29T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-life-in-the-fast-lane-eagles-tribute-band-6/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/02/High-Hand-Brewery-Music-Life-In-The-Fast-Lane-2.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.007Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
     },
     {
       "id": "evt-04c90bae",
@@ -4861,39 +3120,8 @@
       "url": "https://www.atthegrounds.com/event/ncva-girls-power-league-5/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/11/Featured-Images-ATG-3-3.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.553Z",
+      "scrapedAt": "2026-12-15T06:27:47.738Z",
       "source": "at-the-grounds",
-      "confidence": 1
-    },
-    {
-      "id": "evt-31f54e76",
-      "title": "On Stage with 8 Track Massacre",
-      "description": "Come join us at the High-Hand Brewery to hear a live performance by 8 Track Massacre. Embark on a musical journey where they redefine the cover band experience. Beyond the hits, they act as your time machine, transporting you through the decades with electrifying performances that will set the dance floor ablaze. Our mission is to ignite nostalgia, ensuring an unforgettable night of dancing, singing, and perhaps even finding yourself center stage. Let’s create lasting memories with 8 Track Massacre, where every performance becomes a celebration of timeless tunes and the joy of shared music. You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-01-30T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "workshop",
-        "special"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-8-track-massacre-19/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/01/High-Hand-Brewery-Music-8-Track-Massacre-v1.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.007Z",
-      "source": "high-hand-brewing",
       "confidence": 1
     },
     {
@@ -4913,7 +3141,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:18.487Z",
+      "scrapedAt": "2026-12-15T06:29:57.954Z",
       "source": "penryn-ptc",
       "confidence": 0.75
     },
@@ -4938,7 +3166,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437251",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4965,38 +3193,59 @@
       ],
       "url": "https://placer.libcal.com/event/17437331",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:43:19.236Z",
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
     {
-      "id": "evt-8e92cd3f",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band The Remedies",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band “The Remedies” to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2027-02-03T18:00:00-08:00",
+      "id": "evt-699f94ed",
+      "title": "LUSD Board Meeting",
+      "date": "2027-02-04T18:00:00-08:00",
       "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
+      "endTime": "7:00 PM",
       "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
+        "name": "Penryn School / Penryn PTC",
+        "address": "2001 Taylor Rd",
+        "city": "Penryn",
         "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
+        "zip": "95663",
+        "url": "https://www.penrynptc.com/calendar",
+        "lat": 38.851,
+        "lng": -121.1858
       },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-36/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
+      "type": "other",
+      "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:43.007Z",
-      "source": "high-hand-brewing",
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
+      "source": "penryn-ptc",
+      "confidence": 0.85
+    },
+    {
+      "id": "evt-b3b35318",
+      "title": "NCA: Roseville Showdown",
+      "description": "The NCA Roseville Showdown 2027 cheerleading competition is scheduled to take place February 6-7, 2027, in Roseville, California. Tickets go on sale January 22, 2027. Five (5) years of age and under are FREE. Ticket Information @the Grounds Parking: $15 Hotel Information",
+      "date": "2027-02-06T00:00:00-08:00",
+      "startTime": "12:00 AM",
+      "endTime": "11:59 PM",
+      "venue": {
+        "name": "@the Grounds",
+        "address": "700 Event Center Dr",
+        "city": "Roseville",
+        "state": "CA",
+        "zip": "95678",
+        "url": "https://www.atthegrounds.com/events/",
+        "lat": 38.758255,
+        "lng": -121.298361
+      },
+      "type": "beer",
+      "tags": [
+        "beer"
+      ],
+      "url": "https://www.atthegrounds.com/event/nca-roseville-showdown-2/",
+      "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2025/12/Featured-Images-ATG-3-4.png",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:27:47.738Z",
+      "source": "at-the-grounds",
       "confidence": 1
     },
     {
@@ -5024,33 +3273,140 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.926Z",
+      "scrapedAt": "2026-12-15T06:27:47.967Z",
       "source": "auburn-sra",
       "confidence": 1
     },
     {
-      "id": "evt-7c39c716",
-      "title": "National Pizza Day",
-      "description": "Best. Day. Ever. Join us for National Pizza Day February 9th ! (Recurring: Does not Repeat)",
-      "date": "2027-02-08T16:00:00-08:00",
-      "startTime": "11:00 AM - 08:00 PM",
+      "id": "evt-f717f9ed",
+      "title": "Read to a Dog at the Granite Bay Library",
+      "description": "Children 5 and up are invited to attend Read to a Dog the first Saturday of each month at 10:30 a.m. at the Granite Bay Library. This program aims to boost children's reading abilities and self-confidence through the practice of reading aloud to trained therapy dogs. Discover the joy and comfort in reading to these compassionate, non-judgmental, and gentle dogs. No registration required; just grab a book and let the tail-wagging adventures begin!",
+      "date": "2027-02-06T10:30:00-08:00",
+      "startTime": "10:30 AM",
+      "endTime": "11:30 AM",
       "venue": {
-        "name": "Crooked Lane Brewing",
-        "address": "536 Grass Valley Hwy",
+        "name": "Placer County Library - Granite Bay",
+        "address": "6475 Douglas Blvd",
+        "city": "Granite Bay",
+        "state": "CA",
+        "zip": "95746",
+        "url": "https://placer.libcal.com/calendar/granite-bay",
+        "lat": 38.743746,
+        "lng": -121.180929
+      },
+      "type": "other",
+      "tags": [
+        "for-kids",
+        "saturday"
+      ],
+      "url": "https://placer.libcal.com/event/17763608",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:29:59.566Z",
+      "source": "placer-library-granite-bay",
+      "confidence": 1
+    },
+    {
+      "id": "evt-c3dc1bd2",
+      "title": "No School - President's Day",
+      "description": "School closed - holiday",
+      "date": "2027-02-07T16:00:00-08:00",
+      "venue": {
+        "name": "Penryn School / Penryn PTC",
+        "address": "2001 Taylor Rd",
+        "city": "Penryn",
+        "state": "CA",
+        "zip": "95663",
+        "url": "https://www.penrynptc.com/calendar",
+        "lat": 38.851,
+        "lng": -121.1858
+      },
+      "type": "special",
+      "tags": [
+        "special"
+      ],
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:29:57.955Z",
+      "source": "penryn-ptc",
+      "confidence": 0.85
+    },
+    {
+      "id": "evt-e1238ca1",
+      "title": "After Hours Trivia at the Rocklin Library",
+      "description": "Join us for a fun night of trivia at the library! Bring your friends, form a team, and compete for prizes. Don’t miss out on the fun!",
+      "date": "2027-02-07T17:30:00-08:00",
+      "startTime": "5:30 PM",
+      "endTime": "7:00 PM",
+      "venue": {
+        "name": "Placer County Library - Rocklin",
+        "address": "4890 Granite Dr",
+        "city": "Rocklin",
+        "state": "CA",
+        "zip": "95677",
+        "url": "https://placer.libcal.com/calendar/rocklin",
+        "lat": 38.789203,
+        "lng": -121.225991
+      },
+      "type": "trivia",
+      "tags": [
+        "trivia"
+      ],
+      "url": "https://placer.libcal.com/event/17770885",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:30:00.915Z",
+      "source": "placer-library-rocklin",
+      "confidence": 1
+    },
+    {
+      "id": "evt-d0c31ea9",
+      "title": "Baby Lapsit at the Auburn Library",
+      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
+      "date": "2027-02-09T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:30 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
         "city": "Auburn",
         "state": "CA",
         "zip": "95603",
-        "url": "https://crookedlanebrewing.com/auburn-crooked-lane-brewing-company-events",
-        "phone": "(530) 878-7848",
-        "lat": 38.909827,
-        "lng": -121.077143
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
       },
       "type": "other",
       "tags": [],
+      "url": "https://placer.libcal.com/event/17437252",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:25.608Z",
-      "source": "crooked-lane-brewing",
-      "confidence": 0.95
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-36aacc96",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-10T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/17437332",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-15T06:29:58.795Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
     },
     {
       "id": "evt-6eca6e32",
@@ -5077,7 +3433,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.926Z",
+      "scrapedAt": "2026-12-15T06:27:47.967Z",
       "source": "auburn-sra",
       "confidence": 1
     },
@@ -5106,7 +3462,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.926Z",
+      "scrapedAt": "2026-12-15T06:27:47.967Z",
       "source": "auburn-sra",
       "confidence": 1
     },
@@ -5135,7 +3491,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-07T22:42:20.926Z",
+      "scrapedAt": "2026-12-15T06:27:47.967Z",
       "source": "auburn-sra",
       "confidence": 1
     }
