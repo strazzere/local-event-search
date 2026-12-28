@@ -1,8 +1,8 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "generatedAt": "2026-12-21T18:49:25.158Z",
-    "eventCount": 216,
+    "generatedAt": "2026-12-28T19:57:07.116Z",
+    "eventCount": 218,
     "venueCount": 14,
     "venues": [
       "@the Grounds",
@@ -23,917 +23,6 @@
   },
   "events": [
     {
-      "id": "evt-f326b8b4",
-      "title": "No School (Holiday Break)",
-      "description": "School closed",
-      "date": "2026-12-20T16:00:00-08:00",
-      "venue": {
-        "name": "Penryn School / Penryn PTC",
-        "address": "2001 Taylor Rd",
-        "city": "Penryn",
-        "state": "CA",
-        "zip": "95663",
-        "url": "https://www.penrynptc.com/calendar",
-        "lat": 38.851,
-        "lng": -121.1858
-      },
-      "type": "special",
-      "tags": [
-        "special"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
-      "source": "penryn-ptc",
-      "confidence": 0.75
-    },
-    {
-      "id": "evt-b5dc71d5",
-      "title": "After Hours Trivia at the Auburn Library",
-      "description": "Join us for a fun night of trivia at the library! Bring your friends, form a team, and compete for prizes. Don’t miss out on the fun! This Month’s Theme: Trivia Rewind – 90s & 2000’s Millennials, this one’s for you! Relive all the nostalgia and show off how much you remember Y2K before it became a “retro” fashion trend.",
-      "date": "2026-12-20T17:30:00-08:00",
-      "startTime": "5:30 PM",
-      "endTime": "7:00 PM",
-      "venue": {
-        "name": "Placer County Library - Auburn",
-        "address": "350 Nevada St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://placer.libcal.com/calendar/auburn",
-        "lat": 38.906594,
-        "lng": -121.082352
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "url": "https://placer.libcal.com/event/17817411",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.447Z",
-      "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-5591ca69",
-      "title": "Doggiestyle Hot Dogs",
-      "date": "2026-12-21T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "food",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.202Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-eff57826",
-      "title": "Winter Workshop l – Handmade Holiday Frames & Cards",
-      "description": "Create heartfelt handmade gifts just in time for the holiday season! Young artists will design and decorate their own picture frame and matching handmade greeting cards using paint, collage materials, embellishments, stamps, and festive mixed-media techniques. Perfect for gifting to family members, friends, or keeping as a special holiday memory. Students will enjoy holiday treats, festive music, and a cozy creative atmosphere while making meaningful handmade gifts. Participants will also get to choose a festive gift bag to take their projects home in if they would like to gift their creations. This workshop is a great opportunity for parents and caregivers to get some last-minute holiday shopping done while kids create and celebrate at Blue Line Arts. All materials included. Date: 12/21/26 Day of the Week: Monday Duration: 1-Day Workshop Time: 9:00AM-12:00PM Suggested age range: 6-12 years old Family Level Member Price* per session: $45 Price per session: $55 *please note: to unlock member price, members must sign in to account In need of financial assistance? Learn more about our scholarships and apply online",
-      "date": "2026-12-21T09:00:00-08:00",
-      "startTime": "9:00 AM",
-      "endTime": "12:00 PM",
-      "venue": {
-        "name": "Blue Line Arts",
-        "address": "405 Vernon St",
-        "city": "Roseville",
-        "state": "CA",
-        "zip": "95678",
-        "url": "https://www.bluelinearts.org/events/",
-        "lat": 38.747963,
-        "lng": -121.285243
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop",
-        "special",
-        "for-kids",
-        "monday"
-      ],
-      "url": "https://www.bluelinearts.org/event/winter-workshop-l-handmade-holiday-frames-cards",
-      "imageUrl": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-l-Handmade-Holiday-Frames-Handmade-Cards.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:20.393Z",
-      "source": "blue-line-arts",
-      "confidence": 1
-    },
-    {
-      "id": "evt-8449bba6",
-      "title": "Santacos",
-      "date": "2026-12-22T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "food",
-      "tags": [
-        "food"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.202Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-670d7c9e",
-      "title": "Remedy Supply Co. @ Roseville Farmer’s Market",
-      "description": "Our sister coffee roasting company, Remedy Supply Co., has a booth every week, offering a selection of their great coffees. From staple blends and unique single origins to instant coffee and cold brew concentrate—they aim to connect our community with coffee. One cup at a time. The Fountains Roseville 1013 Galleria Blvd Roseville, CA 95678 RemedySupplyCo.com @remedysupply.co",
-      "date": "2026-12-22T00:00:00-08:00",
-      "startTime": "12:00 AM",
-      "endTime": "5:00 AM",
-      "venue": {
-        "name": "The Pour Choice",
-        "address": "177 Sacramento St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://thepourchoice.com/events/",
-        "lat": 38.895019,
-        "lng": -121.07801
-      },
-      "type": "beer",
-      "tags": [
-        "beer"
-      ],
-      "url": "https://thepourchoice.com/event/roseville-farmers-market/",
-      "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/roseville.png",
-      "price": "0",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:25.130Z",
-      "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-160b8dfb",
-      "title": "Tai Chi at the Auburn Library",
-      "description": "Enjoy a gentle T'ai Chi (White Dragon Short Form) session featuring slow, flowing movements and mindful breathing. Improve balance, flexibility, and relaxation while promoting overall well-being. All experience levels are welcome! Note: First-time attendees should arrive at 7:45 for registration paperwork.",
-      "date": "2026-12-22T08:00:00-08:00",
-      "startTime": "8:00 AM",
-      "endTime": "9:00 AM",
-      "venue": {
-        "name": "Placer County Library - Auburn",
-        "address": "350 Nevada St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://placer.libcal.com/calendar/auburn",
-        "lat": 38.906594,
-        "lng": -121.082352
-      },
-      "type": "comedy",
-      "tags": [
-        "comedy"
-      ],
-      "url": "https://placer.libcal.com/event/18170597",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.447Z",
-      "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-afaf654c",
-      "title": "Winter Workshop ll – Tote Bags & Handmade Cards",
-      "description": "Design a one-of-a-kind tote bag and matching holiday cards in this festive maker workshop! Students will personalize canvas totes using fabric markers, paint, stencils, patches, and fun seasonal designs to create a stylish and functional handmade gift. Participants will also create custom cards to pair with their tote for an extra personal touch. Along with creative studio time, students will enjoy holiday treats and festive fun in a welcoming workshop environment. Participants will also get to choose a festive gift bag to take their projects home in if they plan to gift their handmade creations. This workshop is also the perfect opportunity for parents and caregivers to finish up last-minute holiday shopping while kids enjoy a creative morning at Blue Line Arts. All materials included. Date: 12/22/26 Day of the Week: Tuesday Duration: 1-Day Workshop Time: 9:00AM-12:00PM Suggested age range: 6-12 years old Family Level Member Price* per session: $45 Price per session: $55 *please note: to unlock member price, members must sign in to account In need of financial assistance? Learn more about our scholarships and apply online",
-      "date": "2026-12-22T09:00:00-08:00",
-      "startTime": "9:00 AM",
-      "endTime": "12:00 PM",
-      "venue": {
-        "name": "Blue Line Arts",
-        "address": "405 Vernon St",
-        "city": "Roseville",
-        "state": "CA",
-        "zip": "95678",
-        "url": "https://www.bluelinearts.org/events/",
-        "lat": 38.747963,
-        "lng": -121.285243
-      },
-      "type": "beer",
-      "tags": [
-        "beer",
-        "paint",
-        "workshop",
-        "special",
-        "for-kids",
-        "tuesday"
-      ],
-      "url": "https://www.bluelinearts.org/event/winter-workshop-ll-tote-bags-handmade-cards",
-      "imageUrl": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-ll-Tote-Bags-Handmade-Cards.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:20.394Z",
-      "source": "blue-line-arts",
-      "confidence": 1
-    },
-    {
-      "id": "evt-ac4c1e87",
-      "title": "Baby Lapsit at the Auburn Library",
-      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
-      "date": "2026-12-22T09:30:00-08:00",
-      "startTime": "9:30 AM",
-      "endTime": "10:30 AM",
-      "venue": {
-        "name": "Placer County Library - Auburn",
-        "address": "350 Nevada St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://placer.libcal.com/calendar/auburn",
-        "lat": 38.906594,
-        "lng": -121.082352
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/event/17437245",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.447Z",
-      "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-ffbfe093",
-      "title": "Baby Lapsit at the Rocklin Library",
-      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
-      "date": "2026-12-22T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:30 AM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.389Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-57f55c3e",
-      "title": "Bella Familia6pTrivia Night",
-      "date": "2026-12-23T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.202Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-e421a7b7",
-      "title": "Bella Familia",
-      "date": "2026-12-23T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.202Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-0ee6f389",
-      "title": "Trivia Night",
-      "date": "2026-12-23T00:00:00-08:00",
-      "startTime": "6:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.202Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-68a47925",
-      "title": "Winter Workshop lll – Trinket Box & Handmade Cards",
-      "description": "Get creative and make meaningful handmade gifts in this festive holiday workshop! Students will decorate their own trinket box using paint, gems, collage, metallic finishes, and other fun embellishments, creating a unique keepsake box perfect for jewelry, treasures, or special notes. Participants will also design handmade holiday cards to complete their personalized gift set. Students will enjoy holiday treats and a cheerful seasonal atmosphere while creating personalized gifts to take home. Participants will also get to choose a festive gift bag for their projects if they would like to gift their creations to someone special. Parents and caregivers can also take advantage of the workshop time to get some last-minute holiday shopping done while kids create at Blue Line Arts. All materials included. Date: 12/23/26 Day of the Week: Wednesday Duration: 1-Day Workshop Time: 9:00AM-12:00PM Suggested age range: 6-12 years old Family Level Member Price* per session: $45 Price per session: $55 *please note: to unlock member price, members must sign in to account In need of financial assistance? Learn more about our scholarships and apply online",
-      "date": "2026-12-23T09:00:00-08:00",
-      "startTime": "9:00 AM",
-      "endTime": "12:00 PM",
-      "venue": {
-        "name": "Blue Line Arts",
-        "address": "405 Vernon St",
-        "city": "Roseville",
-        "state": "CA",
-        "zip": "95678",
-        "url": "https://www.bluelinearts.org/events/",
-        "lat": 38.747963,
-        "lng": -121.285243
-      },
-      "type": "beer",
-      "tags": [
-        "beer",
-        "paint",
-        "workshop",
-        "special",
-        "for-kids",
-        "wednesday"
-      ],
-      "url": "https://www.bluelinearts.org/event/winter-workshop-lll-trinket-box-handmade-cards",
-      "imageUrl": "https://www.bluelinearts.org/wp-content/uploads/2026/06/Winter-Workshop-lll-Trinket-Box-Handmade-Cards.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:20.394Z",
-      "source": "blue-line-arts",
-      "confidence": 1
-    },
-    {
-      "id": "evt-fb63c5e6",
-      "title": "Toddler Time at the Auburn Library",
-      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
-      "date": "2026-12-23T09:30:00-08:00",
-      "startTime": "9:30 AM",
-      "endTime": "10:00 AM",
-      "venue": {
-        "name": "Placer County Library - Auburn",
-        "address": "350 Nevada St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://placer.libcal.com/calendar/auburn",
-        "lat": 38.906594,
-        "lng": -121.082352
-      },
-      "type": "other",
-      "tags": [
-        "for-kids"
-      ],
-      "url": "https://placer.libcal.com/event/17437325",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.447Z",
-      "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-bd811615",
-      "title": "Baby Lapsit at the Granite Bay Library",
-      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
-      "date": "2026-12-23T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:30 AM",
-      "venue": {
-        "name": "Placer County Library - Granite Bay",
-        "address": "6475 Douglas Blvd",
-        "city": "Granite Bay",
-        "state": "CA",
-        "zip": "95746",
-        "url": "https://placer.libcal.com/calendar/granite-bay",
-        "lat": 38.743746,
-        "lng": -121.180929
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/calendar/GraniteBay/BabyLapsit",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.368Z",
-      "source": "placer-library-granite-bay",
-      "confidence": 1
-    },
-    {
-      "id": "evt-d43b2e6d",
-      "title": "Toddler Time at the Rocklin Library",
-      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
-      "date": "2026-12-23T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:00 AM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "other",
-      "tags": [
-        "for-kids"
-      ],
-      "url": "https://placer.libcal.com/calendar/Rocklin/ToddlerTime",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.389Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-a9f90ca5",
-      "title": "Book Club at the Auburn Library",
-      "description": "Join us for our monthly book club discussions for adults. You'll meet new people with similar interests and chat with our library staff about our monthly selection. Learn and discuss different perspectives in this safe and respectful environment. No Registration Required",
-      "date": "2026-12-23T15:00:00-08:00",
-      "startTime": "3:00 PM",
-      "endTime": "4:00 PM",
-      "venue": {
-        "name": "Placer County Library - Auburn",
-        "address": "350 Nevada St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://placer.libcal.com/calendar/auburn",
-        "lat": 38.906594,
-        "lng": -121.082352
-      },
-      "type": "workshop",
-      "tags": [
-        "workshop"
-      ],
-      "url": "https://placer.libcal.com/event/17437425",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
-      "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-ba5792b6",
-      "title": "Christmas Eve",
-      "description": "Recurring: Does not Repeat",
-      "date": "2026-12-23T16:00:00-08:00",
-      "startTime": "12:00 PM - 05:00 PM",
-      "venue": {
-        "name": "Crooked Lane Brewing",
-        "address": "536 Grass Valley Hwy",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://crookedlanebrewing.com/auburn-crooked-lane-brewing-company-events",
-        "phone": "(530) 878-7848",
-        "lat": 38.909827,
-        "lng": -121.077143
-      },
-      "type": "other",
-      "tags": [],
-      "imageUrl": "https://static.spotapps.co/spots/c8/d0a57ebf114daa8d1ab603f461da4d/w926",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:22.300Z",
-      "source": "crooked-lane-brewing",
-      "confidence": 0.95
-    },
-    {
-      "id": "evt-bb6c10c1",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band J’s Place",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band “J’s Place” to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-23T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "wednesday"
-      ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-32/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.414Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-f66b33af",
-      "title": "Tai Chi at the Auburn Library",
-      "description": "Enjoy a gentle T'ai Chi (White Dragon Short Form) session featuring slow, flowing movements and mindful breathing. Improve balance, flexibility, and relaxation while promoting overall well-being. All experience levels are welcome! Note: First-time attendees should arrive at 7:45 for registration paperwork.",
-      "date": "2026-12-24T08:00:00-08:00",
-      "startTime": "8:00 AM",
-      "endTime": "9:00 AM",
-      "venue": {
-        "name": "Placer County Library - Auburn",
-        "address": "350 Nevada St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://placer.libcal.com/calendar/auburn",
-        "lat": 38.906594,
-        "lng": -121.082352
-      },
-      "type": "comedy",
-      "tags": [
-        "comedy"
-      ],
-      "url": "https://placer.libcal.com/event/18170598",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
-      "source": "placer-library-auburn",
-      "confidence": 1
-    },
-    {
-      "id": "evt-ed75a27f",
-      "title": "Toddler Time at the Granite Bay Library",
-      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
-      "date": "2026-12-24T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:00 AM",
-      "venue": {
-        "name": "Placer County Library - Granite Bay",
-        "address": "6475 Douglas Blvd",
-        "city": "Granite Bay",
-        "state": "CA",
-        "zip": "95746",
-        "url": "https://placer.libcal.com/calendar/granite-bay",
-        "lat": 38.743746,
-        "lng": -121.180929
-      },
-      "type": "other",
-      "tags": [
-        "for-kids"
-      ],
-      "url": "https://placer.libcal.com/calendar/GraniteBay/ToddlerTime",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
-      "source": "placer-library-granite-bay",
-      "confidence": 1
-    },
-    {
-      "id": "evt-fac1d134",
-      "title": "Baby Lapsit at the Rocklin Library",
-      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
-      "date": "2026-12-24T10:30:00-08:00",
-      "startTime": "10:30 AM",
-      "endTime": "11:30 AM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-b7304127",
-      "title": "Fowler Ranch hosts a weekly cornhole competition open to anyone.",
-      "date": "2026-12-24T10:48:36-08:00",
-      "startTime": "6:00pm",
-      "venue": {
-        "name": "Fowler Ranch",
-        "address": "3111 Lincoln Newcastle Hwy",
-        "city": "Lincoln",
-        "state": "CA",
-        "zip": "95648",
-        "url": "https://www.fowlerranch.com/entertainment",
-        "lat": 38.886578,
-        "lng": -121.236461
-      },
-      "type": "other",
-      "tags": [],
-      "isRecurring": true,
-      "recurringPattern": "weekly:thursday",
-      "scrapedAt": "2026-12-21T18:48:36.566Z",
-      "source": "fowler-ranch",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-6cdb04a4",
-      "title": "Closed for Christmas",
-      "description": "Recurring: Does not Repeat",
-      "date": "2026-12-24T16:00:00-08:00",
-      "startTime": "10:00 AM - 10:00 PM",
-      "venue": {
-        "name": "Crooked Lane Brewing",
-        "address": "536 Grass Valley Hwy",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://crookedlanebrewing.com/auburn-crooked-lane-brewing-company-events",
-        "phone": "(530) 878-7848",
-        "lat": 38.909827,
-        "lng": -121.077143
-      },
-      "type": "other",
-      "tags": [],
-      "imageUrl": "https://static.spotapps.co/spots/e3/cfc60f1e59481aa81355e374aab988/w926",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:22.300Z",
-      "source": "crooked-lane-brewing",
-      "confidence": 0.95
-    },
-    {
-      "id": "evt-eb960bd3",
-      "title": "Fowler Ranch presents a weekly Trivia competition hosted by Brain Freeze! Come out and win some prizes!",
-      "date": "2026-12-25T10:48:36-08:00",
-      "startTime": "6:00pm",
-      "venue": {
-        "name": "Fowler Ranch",
-        "address": "3111 Lincoln Newcastle Hwy",
-        "city": "Lincoln",
-        "state": "CA",
-        "zip": "95648",
-        "url": "https://www.fowlerranch.com/entertainment",
-        "lat": 38.886578,
-        "lng": -121.236461
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "isRecurring": true,
-      "recurringPattern": "weekly:friday",
-      "scrapedAt": "2026-12-21T18:48:36.566Z",
-      "source": "fowler-ranch",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-ace95486",
-      "title": "West Coast Tacos",
-      "date": "2026-12-26T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "food",
-      "tags": [
-        "food"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.203Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-f079fee2",
-      "title": "Remedy Supply Co. @ Auburn Farmer’s Market",
-      "description": "Our sister boutique coffee roasting company, Remedy Supply Co., has a booth every week, selling all the great coffees they have to offer. From staple blends and unique single origins to instant coffee and cold brew concentrate—they aim to connect our community with coffee. One cup at a time. 150 Auburn Folsom Rd. Auburn, CA 95603 RemedySupplyCo.com @remedysupply.co",
-      "date": "2026-12-26T00:00:00-08:00",
-      "startTime": "12:00 AM",
-      "endTime": "4:00 AM",
-      "venue": {
-        "name": "The Pour Choice",
-        "address": "177 Sacramento St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://thepourchoice.com/events/",
-        "lat": 38.895019,
-        "lng": -121.07801
-      },
-      "type": "beer",
-      "tags": [
-        "beer"
-      ],
-      "url": "https://thepourchoice.com/event/auburn-farmers-market/",
-      "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/auburn.png",
-      "price": "0",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:25.130Z",
-      "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-992b346a",
-      "title": "Builders Club at the Rocklin Library",
-      "description": "Calling all LEGO® lovers! Join us each month to construct our building challenge or create your own design! No Registration Required",
-      "date": "2026-12-26T14:00:00-08:00",
-      "startTime": "2:00 PM",
-      "endTime": "3:00 PM",
-      "venue": {
-        "name": "Placer County Library - Rocklin",
-        "address": "4890 Granite Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://placer.libcal.com/calendar/rocklin",
-        "lat": 38.789203,
-        "lng": -121.225991
-      },
-      "type": "other",
-      "tags": [],
-      "url": "https://placer.libcal.com/event/17693434",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
-      "source": "placer-library-rocklin",
-      "confidence": 1
-    },
-    {
-      "id": "evt-bc7fafba",
-      "title": "On Stage with Bananafish — Let the Good Times Roll",
-      "description": "Come join us at High-Hand Brewery to hear a live performance by Bananafish. Get ready to hit the dance floor! Serving up a high-energy mix of the ultimate rock and pop cover hits, Sacramento-area favorite Bananafish pays tribute to the classic dance-rock anthems that have kept generations moving for decades. Fronted by powerhouse vocalist Jimmy Oliver and backed by a razor-sharp rhythm section, this dynamic three-piece powerhouse is on a strict mission to keep you drinking, dancing, and smiling all night long. From timeless rock ‘n’ roll classics to driving pop-rock favorites, Bananafish delivers a massive, party-starting setlist guaranteed to pack the house and keep the crowd moving. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-26T18:00:00-08:00",
-      "startTime": "6:00 PM",
-      "endTime": "9:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint",
-        "workshop"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-bananafish-let-the-good-times-roll-2/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/12/High-Hand-Brewery-Music-Bananafish-2.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.414Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
-      "id": "evt-bf8cc2ec",
-      "title": "TRIVIA NIGHT",
-      "date": "2026-12-27T00:00:00-08:00",
-      "startTime": "",
-      "venue": {
-        "name": "Mindscape Fermentations",
-        "address": "5424 Crossings Dr",
-        "city": "Rocklin",
-        "state": "CA",
-        "zip": "95677",
-        "url": "https://mindscape-fermentations.com/events/",
-        "phone": "(530) 820-4330",
-        "lat": 38.799853,
-        "lng": -121.203275
-      },
-      "type": "trivia",
-      "tags": [
-        "trivia"
-      ],
-      "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527-893-591/",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.700Z",
-      "source": "mindscape-fermentations",
-      "confidence": 0.8
-    },
-    {
-      "id": "evt-db9d5ee8",
-      "title": "Señor Burger",
-      "date": "2026-12-27T00:00:00-08:00",
-      "startTime": "12:00 PM",
-      "venue": {
-        "name": "Moonraker Brewing",
-        "address": "12970 Earhart Ave",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95602",
-        "url": "https://www.moonrakerbrewing.com/food-events-auburn",
-        "phone": "(530) 745-6816",
-        "lat": 38.950782,
-        "lng": -121.081713
-      },
-      "type": "food",
-      "tags": [
-        "food"
-      ],
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.203Z",
-      "source": "moonraker-brewing",
-      "confidence": 0.85
-    },
-    {
-      "id": "evt-b919e6ec",
-      "title": "Remedy Supply Co. @ Lincoln Farmer’s Market",
-      "description": "Our sister boutique coffee roasting company, Remedy Supply Co., has a booth every week, offering a selection of their great coffees. From staple blends and unique single origins to instant coffee and cold brew concentrate—they aim to connect our community with coffee. One cup at a time. 3111 Lincoln Newcastle Hwy Lincoln, CA 95648 RemedySupplyCo.com @remedysupply.co",
-      "date": "2026-12-27T00:00:00-08:00",
-      "startTime": "1:00 AM",
-      "endTime": "5:00 AM",
-      "venue": {
-        "name": "The Pour Choice",
-        "address": "177 Sacramento St",
-        "city": "Auburn",
-        "state": "CA",
-        "zip": "95603",
-        "url": "https://thepourchoice.com/events/",
-        "lat": 38.895019,
-        "lng": -121.07801
-      },
-      "type": "beer",
-      "tags": [
-        "beer"
-      ],
-      "url": "https://thepourchoice.com/event/lincoln-farmers-market/",
-      "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/lincoln.png",
-      "price": "0",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:25.131Z",
-      "source": "pour-choice",
-      "confidence": 1
-    },
-    {
-      "id": "evt-fed8749e",
-      "title": "On Stage with Wreckless Abandon",
-      "description": "Get ready for a high-energy afternoon at the brewery with The Wreckless Abandon! Delivering a crowd-pleasing mix of popular rock ‘n’ roll anthems and upbeat dance hits, they bring the ultimate party soundtrack for grabbing a cold craft pint, hitting the dance floor, and singing along with friends. Only guests 18 and older may attend our “On Stage” concerts.",
-      "date": "2026-12-27T14:00:00-08:00",
-      "startTime": "2:00 PM",
-      "endTime": "5:00 PM",
-      "venue": {
-        "name": "High Hand Brewing Company",
-        "address": "3750 Taylor Rd",
-        "city": "Loomis",
-        "state": "CA",
-        "zip": "95650",
-        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
-        "lat": 38.818554,
-        "lng": -121.196137
-      },
-      "type": "music",
-      "tags": [
-        "music",
-        "beer",
-        "paint"
-      ],
-      "url": "https://www.highhandnursery.com/event/on-stage-with-wreckless-abandon/",
-      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/12/High-Hand-Brewing-Company-The-Wreckless-Abandon.jpg",
-      "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.414Z",
-      "source": "high-hand-brewing",
-      "confidence": 1
-    },
-    {
       "id": "evt-e1c08da6",
       "title": "Doggiestyle Hot Dogs",
       "date": "2026-12-28T00:00:00-08:00",
@@ -952,7 +41,7 @@
       "type": "food",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.203Z",
+      "scrapedAt": "2026-12-28T19:56:54.540Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -980,7 +69,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437088",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1005,7 +94,7 @@
         "food"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.203Z",
+      "scrapedAt": "2026-12-28T19:56:54.540Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1034,7 +123,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/roseville.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:25.131Z",
+      "scrapedAt": "2026-12-28T19:57:07.104Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -1061,7 +150,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170599",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1086,7 +175,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437246",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1111,7 +200,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -1136,7 +225,7 @@
         "trivia"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.203Z",
+      "scrapedAt": "2026-12-28T19:56:54.540Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1159,7 +248,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.203Z",
+      "scrapedAt": "2026-12-28T19:56:54.540Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1184,7 +273,7 @@
         "trivia"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.203Z",
+      "scrapedAt": "2026-12-28T19:56:54.540Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1211,7 +300,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437326",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1239,7 +328,7 @@
       ],
       "url": "https://placer.libcal.com/event/16047528",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -1264,7 +353,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/GraniteBay/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.681Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -1291,7 +380,7 @@
       ],
       "url": "https://placer.libcal.com/calendar/Rocklin/ToddlerTime",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -1321,7 +410,7 @@
       "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew/2026-12-30/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.414Z",
+      "scrapedAt": "2026-12-28T19:56:18.772Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -1349,7 +438,7 @@
       "url": "https://www.omakaseporfavor.com/events-2/new-years-eve-dinner",
       "imageUrl": "https://images.squarespace-cdn.com/content/v1/62c5e419ba47737d0a58abda/a60da967-cb76-49de-baf5-192a26e26baa/NIght%2Bwave%2B1.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.641Z",
+      "scrapedAt": "2026-12-28T19:56:54.832Z",
       "source": "omakase-por-favor",
       "confidence": 0.9
     },
@@ -1376,7 +465,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170600",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1403,7 +492,7 @@
       ],
       "url": "https://placer.libcal.com/calendar/GraniteBay/ToddlerTime",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.681Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -1428,9 +517,32 @@
       "tags": [],
       "url": "https://placer.libcal.com/calendar/Rocklin/BabyLapsit",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
       "confidence": 1
+    },
+    {
+      "id": "evt-b0fa1798",
+      "title": "Fowler Ranch hosts a weekly cornhole competition open to anyone.",
+      "date": "2026-12-31T11:56:15-08:00",
+      "startTime": "6:00pm",
+      "venue": {
+        "name": "Fowler Ranch",
+        "address": "3111 Lincoln Newcastle Hwy",
+        "city": "Lincoln",
+        "state": "CA",
+        "zip": "95648",
+        "url": "https://www.fowlerranch.com/entertainment",
+        "lat": 38.886578,
+        "lng": -121.236461
+      },
+      "type": "other",
+      "tags": [],
+      "isRecurring": true,
+      "recurringPattern": "weekly:thursday",
+      "scrapedAt": "2026-12-28T19:56:15.042Z",
+      "source": "fowler-ranch",
+      "confidence": 0.85
     },
     {
       "id": "evt-00ef8671",
@@ -1458,7 +570,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-bad-cat-2/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/11/High-Hand-Brewery-Music-Bad-Cat-2-1.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.414Z",
+      "scrapedAt": "2026-12-28T19:56:18.772Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -1490,7 +602,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-victori-4/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/07/High-Hand-Brewery-Music-Victori.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.772Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -1518,9 +630,34 @@
       ],
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:19.264Z",
+      "scrapedAt": "2026-12-28T19:55:57.523Z",
       "source": "auburn-sra",
       "confidence": 1
+    },
+    {
+      "id": "evt-0f907a94",
+      "title": "Fowler Ranch presents a weekly Trivia competition hosted by Brain Freeze! Come out and win some prizes!",
+      "date": "2027-01-01T11:56:15-08:00",
+      "startTime": "6:00pm",
+      "venue": {
+        "name": "Fowler Ranch",
+        "address": "3111 Lincoln Newcastle Hwy",
+        "city": "Lincoln",
+        "state": "CA",
+        "zip": "95648",
+        "url": "https://www.fowlerranch.com/entertainment",
+        "lat": 38.886578,
+        "lng": -121.236461
+      },
+      "type": "trivia",
+      "tags": [
+        "trivia"
+      ],
+      "isRecurring": true,
+      "recurringPattern": "weekly:friday",
+      "scrapedAt": "2026-12-28T19:56:15.042Z",
+      "source": "fowler-ranch",
+      "confidence": 0.85
     },
     {
       "id": "evt-828d9ca9",
@@ -1549,7 +686,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-static-sugar-2/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/03/High-Hand-Brewery-Music-Static-Sugar.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.772Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -1577,7 +714,7 @@
       "url": "https://www.atthegrounds.com/event/redwood-rumble-3/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/07/Featured-Images-ATG-35.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:18.263Z",
+      "scrapedAt": "2026-12-28T19:55:57.255Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -1606,7 +743,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:19.265Z",
+      "scrapedAt": "2026-12-28T19:55:57.524Z",
       "source": "auburn-sra",
       "confidence": 1
     },
@@ -1629,7 +766,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:18.203Z",
+      "scrapedAt": "2026-12-28T19:56:54.540Z",
       "source": "moonraker-brewing",
       "confidence": 0.85
     },
@@ -1658,7 +795,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/auburn.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:25.131Z",
+      "scrapedAt": "2026-12-28T19:57:07.104Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -1686,8 +823,39 @@
       ],
       "url": "https://placer.libcal.com/event/17763607",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.681Z",
       "source": "placer-library-granite-bay",
+      "confidence": 1
+    },
+    {
+      "id": "evt-1c55e576",
+      "title": "Monthly Family Activity Day | January",
+      "description": "Bring your family into the gallery for Monthly Family Activity Day to enjoy an art project as a family- drop-in arts and crafts activities are a great way for children to explore their creativity and dabble in a variety of different art mediums. A Blue Line Arts team member will be on site to walk you through the steps of creating the project. Each month, a new project and art activity will be featured and inspired by the themes currently on display in the gallery. All materials, supplies and instruction will be provided. RSVP is required so that we can anticipate how many art supplies to provide. Participation is complimentary for all Blue Line Arts Family Level Members Non-Members: $5.00 materials fee per participant Schedule: Saturday, January 2nd, 11AM-2PM",
+      "date": "2027-01-02T11:00:00-08:00",
+      "startTime": "11:00 AM",
+      "endTime": "2:00 PM",
+      "venue": {
+        "name": "Blue Line Arts",
+        "address": "405 Vernon St",
+        "city": "Roseville",
+        "state": "CA",
+        "zip": "95678",
+        "url": "https://www.bluelinearts.org/events/",
+        "lat": 38.747963,
+        "lng": -121.285243
+      },
+      "type": "beer",
+      "tags": [
+        "beer",
+        "paint",
+        "for-kids",
+        "saturday"
+      ],
+      "url": "https://www.bluelinearts.org/event/monthly-family-activity-day-january",
+      "imageUrl": "https://www.bluelinearts.org/wp-content/uploads/2023/10/1st-Saturday-January.jpg",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:55:59.214Z",
+      "source": "blue-line-arts",
       "confidence": 1
     },
     {
@@ -1713,7 +881,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170542",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1743,7 +911,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-playback/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/12/High-Hand-Brewing-Company-Playback.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.772Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -1769,7 +937,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527-893-591-781/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.701Z",
+      "scrapedAt": "2026-12-28T19:56:28.073Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -1798,7 +966,7 @@
       "imageUrl": "https://thepourchoice.com/wp-content/uploads/2021/05/lincoln.png",
       "price": "0",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:25.131Z",
+      "scrapedAt": "2026-12-28T19:57:07.105Z",
       "source": "pour-choice",
       "confidence": 1
     },
@@ -1828,7 +996,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-spiral-sunset-2/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/05/High-Hand-Brewery-Music-Spiral-Sunset.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.772Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -1856,7 +1024,7 @@
       ],
       "url": "https://placer.libcal.com/event/17770884",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -1883,7 +1051,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170601",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1908,7 +1076,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437247",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1933,8 +1101,35 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289975",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
+      "confidence": 1
+    },
+    {
+      "id": "evt-96f8b3e3",
+      "title": "Crafternoons in the Makerspace for Teens",
+      "description": "Calling all creative teens! Join us in the Makerspace at Auburn Library for weekly craft sessions! We will focus on a new area of crafts every month! Space is limited - pick up a ticket at the Auburn Library service desk up to 15 mins prior to session start. Tickets offered on a first come, first serve basis.",
+      "date": "2027-01-05T16:00:00-08:00",
+      "startTime": "4:00 PM",
+      "endTime": "5:30 PM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "paint",
+      "tags": [
+        "paint"
+      ],
+      "url": "https://placer.libcal.com/event/18336809",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
+      "source": "placer-library-auburn",
       "confidence": 1
     },
     {
@@ -1960,7 +1155,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437327",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.448Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -1985,7 +1180,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289485",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.681Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2012,7 +1207,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290146",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2042,7 +1237,7 @@
       "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-35/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -2068,7 +1263,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/music-bingo-999-359-310-753-847-455-774-442-615-129-181-498-677-525-896-674-283-601-278-786-611-856-839-986-831-474-307-980-318-364-878-863-788-944-499-393-714-735-568-532-508-674-476/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.701Z",
+      "scrapedAt": "2026-12-28T19:56:28.073Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -2095,7 +1290,34 @@
       ],
       "url": "https://placer.libcal.com/event/18170602",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-ebddf739",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-01-07T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18317501",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2122,7 +1344,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289571",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.681Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2147,8 +1369,35 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289976",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
+      "confidence": 1
+    },
+    {
+      "id": "evt-70d01e70",
+      "title": "Crafternoons in the Makerspace for Adults",
+      "description": "Calling all creative adults! Join us in the Makerspace at Auburn Library for weekly craft sessions! We will focus on a new area of crafts every month! Space is limited - pick up a ticket at the Auburn Library service desk up to 15 mins prior to session start. Tickets offered on a first come, first serve basis.",
+      "date": "2027-01-07T16:00:00-08:00",
+      "startTime": "4:00 PM",
+      "endTime": "5:30 PM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "paint",
+      "tags": [
+        "paint"
+      ],
+      "url": "https://placer.libcal.com/event/18336811",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
+      "source": "placer-library-auburn",
       "confidence": 1
     },
     {
@@ -2170,7 +1419,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.527Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -2196,7 +1445,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/the-friday-collective/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.701Z",
+      "scrapedAt": "2026-12-28T19:56:28.073Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -2223,7 +1472,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290226",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.390Z",
+      "scrapedAt": "2026-12-28T19:56:58.768Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2252,7 +1501,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-the-frat-boys-6/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewery-The-Frat-Boys.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -2278,7 +1527,7 @@
       "url": "https://www.atthegrounds.com/event/wcvba-sactown-showdown-2/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/09/Featured-Images-ATG-3.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:18.263Z",
+      "scrapedAt": "2026-12-28T19:55:57.256Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -2309,7 +1558,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-mullet-mechanix-4/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/12/High-Hand-Brewery-Music-Mullet-Mechanix.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -2335,7 +1584,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/live-music-jam-session-888-945-466-721-925-529-440-944-874-888-219-573-121-835-364-716-581-214-245-843-810-874-114-354-537-364-805/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.701Z",
+      "scrapedAt": "2026-12-28T19:56:28.073Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -2361,7 +1610,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527-893-591-781-804/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.702Z",
+      "scrapedAt": "2026-12-28T19:56:28.073Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -2392,7 +1641,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-legal-addiction/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/10/High-Hand-Brewing-Company-Legal-Addiction.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -2417,7 +1666,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18274495",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2441,7 +1690,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.527Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.95
     },
@@ -2468,7 +1717,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170603",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2493,7 +1742,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437248",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2518,7 +1767,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289977",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2545,7 +1794,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437328",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2570,7 +1819,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289486",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2597,7 +1846,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290147",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2622,7 +1871,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289780",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2652,7 +1901,7 @@
       "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-34/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -2678,7 +1927,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/music-bingo-999-359-310-753-847-455-774-442-615-129-181-498-677-525-896-674-283-601-278-786-611-856-839-986-831-474-307-980-318-364-878-863-788-944-499-393-714-735-568-532-508-674-476-954/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.702Z",
+      "scrapedAt": "2026-12-28T19:56:28.074Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -2705,7 +1954,34 @@
       ],
       "url": "https://placer.libcal.com/event/18170604",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.039Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-74ed2b9b",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-01-14T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18317502",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -2732,7 +2008,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289572",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2757,7 +2033,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289978",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2784,7 +2060,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290385",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2806,7 +2082,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.75
     },
@@ -2832,7 +2108,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/the-friday-collective-601/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.702Z",
+      "scrapedAt": "2026-12-28T19:56:28.074Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -2859,7 +2135,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290227",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -2890,14 +2166,14 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-foreigner-legacy-6/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/03/High-Hand-Brewery-Music-Foreigner-Legacy.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.415Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
     {
       "id": "evt-162d7d1f",
       "title": "NorCal Winter Classic",
-      "description": "@the Grounds will be welcoming the Open Elite Divisions at our state-of-the-art Roebbelen Center! Come cheer on your favorite team as they close out their winter season! @theGrounds Parking: $15",
+      "description": "@the Grounds will be welcoming the Open Elite Divisions at our state-of-the-art Roebbelen Center! Come cheer on your favorite team as they close out their winter season! Spectator Ticket link will be live January 4th, 2027. @theGrounds Parking: $15 Hotel Information",
       "date": "2027-01-16T00:00:00-08:00",
       "startTime": "12:00 AM",
       "endTime": "11:59 PM",
@@ -2919,7 +2195,7 @@
       "url": "https://www.atthegrounds.com/event/norcal-winter-classic-4/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/09/Featured-Images-ATG-3-1.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:18.264Z",
+      "scrapedAt": "2026-12-28T19:55:57.256Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -2947,7 +2223,7 @@
       ],
       "url": "https://placer.libcal.com/event/16218161",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -2977,7 +2253,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-the-gen-xers-8/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/07/High-Hand-Brewery-Music-Gen-Xers.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -3003,7 +2279,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/trivia-night-999-690-812-906-953-155-116-822-235-157-598-714-415-873-555-392-609-230-961-821-676-648-912-964-972-152-467-923-497-976-179-150-995-236-318-553-633-633-653-549-527-893-591-781-804-899/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.702Z",
+      "scrapedAt": "2026-12-28T19:56:28.074Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -3033,7 +2309,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-open-fire/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/11/High-Hand-Brewing-Company-Open-Fire.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -3058,7 +2334,7 @@
         "special"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -3086,7 +2362,7 @@
       ],
       "url": "https://placer.libcal.com/event/17817412",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3115,7 +2391,7 @@
         "monday"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.95
     },
@@ -3142,7 +2418,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170605",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3167,7 +2443,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437249",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3192,7 +2468,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289979",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3220,7 +2496,7 @@
       ],
       "url": "https://placer.libcal.com/event/17763595",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3247,7 +2523,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437329",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3272,7 +2548,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289487",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -3299,7 +2575,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290148",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3326,7 +2602,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289766",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -3351,7 +2627,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437402",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3381,7 +2657,7 @@
       "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-33/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -3407,7 +2683,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/music-bingo-999-359-310-753-847-455-774-442-615-129-181-498-677-525-896-674-283-601-278-786-611-856-839-986-831-474-307-980-318-364-878-863-788-944-499-393-714-735-568-532-508-674-476-954-988/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.702Z",
+      "scrapedAt": "2026-12-28T19:56:28.074Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -3434,7 +2710,34 @@
       ],
       "url": "https://placer.libcal.com/event/18170606",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-1f58c42d",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-01-21T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18317503",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3461,7 +2764,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289573",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -3486,7 +2789,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289980",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3508,7 +2811,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -3539,7 +2842,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-the-chicago-steve-comedy-show/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/11/High-Hand-Brewing-Company-Comedy-Show.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -3568,7 +2871,7 @@
       "url": "https://www.atthegrounds.com/event/byers-rose-gold-classic-2027/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2025/12/Featured-Images-ATG-3-2.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:18.264Z",
+      "scrapedAt": "2026-12-28T19:55:57.256Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -3595,7 +2898,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290228",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3626,8 +2929,38 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-cougar-adams-5/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/04/High-Hand-Brewery-Music-Cougar-Adams-Band.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
+      "confidence": 1
+    },
+    {
+      "id": "evt-61d4ad22",
+      "title": "Tamaroo Bar Hike",
+      "description": "When: Saturday, January 23, 2027 at 10:00 AM Where: Auburn Overlook Restrooms Details: Dale Dr, Robie Fuel Break, Tamaroo Bar, and Western States trails. We’ll hike a 5-mile semi-loop to the Tamaroo Bar on the American River and enjoy a lunch break on the rocky beach before heading back up to our start. Enjoy river views and intriguing Auburn dam site relics on the way down to our lunch spot, the site of early gold mining and a water claim that that has existed since 1853. Easy-moderate down ...",
+      "date": "2027-01-23T00:00:00-08:00",
+      "startTime": "10:00 AM",
+      "venue": {
+        "name": "Auburn State Recreation Area",
+        "address": "501 El Dorado Street",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://www.parks.ca.gov/?page_id=26506",
+        "phone": "(530) 745-2202",
+        "lat": 38.901562,
+        "lng": -121.055992
+      },
+      "type": "food",
+      "tags": [
+        "food",
+        "beer",
+        "paint",
+        "saturday"
+      ],
+      "url": "https://www.parks.ca.gov/?page_id=26506",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:55:57.524Z",
+      "source": "auburn-sra",
       "confidence": 1
     },
     {
@@ -3652,7 +2985,7 @@
       ],
       "url": "https://mindscape-fermentations.com/events/80s-new-wave-night-with-dj-snacks-455-748/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.703Z",
+      "scrapedAt": "2026-12-28T19:56:28.074Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
     },
@@ -3677,7 +3010,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17693435",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.391Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3708,7 +3041,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-little-dreamer-honoring-van-halen-2/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/05/High-Hand-Brewery-Music-Little-Dreamer-2.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -3734,9 +3067,39 @@
       ],
       "url": "https://mindscape-fermentations.com/events/live-music-jam-session-888-945-466-721-925-529-440-944-874-888-219-573-121-835-364-716-581-214-245-843-810-874-114-354-537-364-805-358/",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:51.703Z",
+      "scrapedAt": "2026-12-28T19:56:28.074Z",
       "source": "mindscape-fermentations",
       "confidence": 0.8
+    },
+    {
+      "id": "evt-dd9b076c",
+      "title": "On Stage with The Wayward Buffalo",
+      "description": "Come join us at High-Hand Brewery to hear a live performance by The Wayward Buffalo. Plan for an unforgettable evening with The Wayward Buffalo—a Sacramento-area folk-rock/Americana ensemble whose performances feel like gathering around a campfire with old friends. Their soulful storytelling, driving guitar riffs, and soaring harmonies offer a uniquely warm, authentic experience that draws listeners into each song’s emotional journey. With an intimate stage presence and the genuine energy of friends making music together, their gigs are both adventurous and heartfelt—perfect for anyone who treasures music made with sincerity and meant to bring people together. Only guests 18 and older may attend our “On Stage” concerts.",
+      "date": "2027-01-24T14:00:00-08:00",
+      "startTime": "2:00 PM",
+      "endTime": "5:00 PM",
+      "venue": {
+        "name": "High Hand Brewing Company",
+        "address": "3750 Taylor Rd",
+        "city": "Loomis",
+        "state": "CA",
+        "zip": "95650",
+        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
+        "lat": 38.818554,
+        "lng": -121.196137
+      },
+      "type": "music",
+      "tags": [
+        "music",
+        "beer",
+        "paint"
+      ],
+      "url": "https://www.highhandnursery.com/event/on-stage-with-the-wayward-buffalo-5/",
+      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/09/High-Hand-Brewery-Music-Wayward-Buffalo.jpg",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
+      "source": "high-hand-brewing",
+      "confidence": 1
     },
     {
       "id": "evt-ef5f6c29",
@@ -3761,7 +3124,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170607",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.449Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3786,7 +3149,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437250",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3811,7 +3174,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289981",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3843,7 +3206,7 @@
       "url": "https://www.atthegrounds.com/event/tabernacle-encounter/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/12/Featured-Images-ATG-3-20.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:18.264Z",
+      "scrapedAt": "2026-12-28T19:55:57.257Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -3870,7 +3233,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437330",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3895,7 +3258,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289488",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.369Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -3922,7 +3285,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290149",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.769Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -3949,7 +3312,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437426",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -3971,14 +3334,14 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
     {
-      "id": "evt-d084e8c3",
-      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew",
-      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. Each week will also feature a guest band to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
+      "id": "evt-363ff60a",
+      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew | Featuring guest band The Dirty Clean",
+      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. This week will also feature the guest band “The Dirty Clean” to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
       "date": "2027-01-27T18:00:00-08:00",
       "startTime": "6:00 PM",
       "endTime": "9:00 PM",
@@ -3998,10 +3361,10 @@
         "beer",
         "wednesday"
       ],
-      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew/2027-01-27/",
+      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-39/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -4028,7 +3391,34 @@
       ],
       "url": "https://placer.libcal.com/event/18170608",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-abbeda93",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-01-28T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18317504",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4055,7 +3445,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289574",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -4080,7 +3470,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289982",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4102,7 +3492,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.75
     },
@@ -4129,7 +3519,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290229",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4160,7 +3550,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-life-in-the-fast-lane-eagles-tribute-band-6/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/02/High-Hand-Brewery-Music-Life-In-The-Fast-Lane-2.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -4186,7 +3576,7 @@
       "url": "https://www.atthegrounds.com/event/ncva-girls-power-league-5/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/11/Featured-Images-ATG-3-3.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:18.264Z",
+      "scrapedAt": "2026-12-28T19:55:57.257Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -4217,7 +3607,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-8-track-massacre-19/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/01/High-Hand-Brewery-Music-8-Track-Massacre-v1.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.773Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -4247,7 +3637,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-renegade-road-5/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/07/High-Hand-Brewery-Music-Renegade-Road.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.416Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -4268,7 +3658,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.527Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.75
     },
@@ -4295,7 +3685,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170609",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4320,7 +3710,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437251",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4345,7 +3735,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289983",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4372,7 +3762,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437331",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4397,7 +3787,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289489",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -4424,7 +3814,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290150",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4454,7 +3844,7 @@
       "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew-36/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -4481,7 +3871,34 @@
       ],
       "url": "https://placer.libcal.com/event/18170610",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-c77fd5a8",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-04T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18317505",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4508,7 +3925,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289575",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -4533,7 +3950,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289984",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4556,7 +3973,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -4583,7 +4000,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290230",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4613,7 +4030,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-total-recall-14/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/10/High-Hand-Brewery-Music-Total-Recall.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -4641,7 +4058,7 @@
       "url": "https://www.atthegrounds.com/event/nca-roseville-showdown-2/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2025/12/Featured-Images-ATG-3-4.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:18.264Z",
+      "scrapedAt": "2026-12-28T19:55:57.257Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -4670,7 +4087,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:19.265Z",
+      "scrapedAt": "2026-12-28T19:55:57.524Z",
       "source": "auburn-sra",
       "confidence": 1
     },
@@ -4698,8 +4115,39 @@
       ],
       "url": "https://placer.libcal.com/event/17763608",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
+      "confidence": 1
+    },
+    {
+      "id": "evt-68f86f41",
+      "title": "Monthly Family Activity Day | February",
+      "description": "Bring your family into the gallery for Monthly Family Activity Day to enjoy an art project as a family- drop-in arts and crafts activities are a great way for children to explore their creativity and dabble in a variety of different art mediums. A Blue Line Arts team member will be on site to walk you through the steps of creating the project. Each month, a new project and art activity will be featured and inspired by the themes currently on display in the gallery. All materials, supplies and instruction will be provided. RSVP is required so that we can anticipate how many art supplies to provide. Participation is complimentary for all Blue Line Arts Family Level Members Non-Members: $5.00 materials fee per participant Schedule: Saturday, February 6th, 11AM-2PM",
+      "date": "2027-02-06T11:00:00-08:00",
+      "startTime": "11:00 AM",
+      "endTime": "2:00 PM",
+      "venue": {
+        "name": "Blue Line Arts",
+        "address": "405 Vernon St",
+        "city": "Roseville",
+        "state": "CA",
+        "zip": "95678",
+        "url": "https://www.bluelinearts.org/events/",
+        "lat": 38.747963,
+        "lng": -121.285243
+      },
+      "type": "beer",
+      "tags": [
+        "beer",
+        "paint",
+        "for-kids",
+        "saturday"
+      ],
+      "url": "https://www.bluelinearts.org/event/monthly-family-activity-day-february",
+      "imageUrl": "https://www.bluelinearts.org/wp-content/uploads/2023/10/1st-Saturday-February.jpg",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:55:59.214Z",
+      "source": "blue-line-arts",
       "confidence": 1
     },
     {
@@ -4726,7 +4174,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170543",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.040Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4757,7 +4205,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-heavy-petty-4/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2024/11/High-Hand-Brewery-Music-Heavy-Petty.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -4788,7 +4236,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-the-reuben-kincaid-band-2/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/10/High-Hand-Brewery-Reuben-Kincaid.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -4812,7 +4260,7 @@
         "special"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.527Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -4839,7 +4287,7 @@
       ],
       "url": "https://placer.libcal.com/event/17770885",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.392Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4863,7 +4311,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:22.300Z",
+      "scrapedAt": "2026-12-28T19:56:00.884Z",
       "source": "crooked-lane-brewing",
       "confidence": 0.95
     },
@@ -4890,7 +4338,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170611",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.450Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4915,7 +4363,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437252",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.451Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4940,7 +4388,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289985",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -4967,7 +4415,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437332",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.451Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -4992,7 +4440,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289490",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -5019,7 +4467,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290151",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -5044,7 +4492,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289781",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -5074,7 +4522,7 @@
       "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew/2027-02-10/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -5101,7 +4549,34 @@
       ],
       "url": "https://placer.libcal.com/event/18170612",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.451Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-9a63ac31",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-11T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18317506",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -5128,7 +4603,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289576",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -5153,7 +4628,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289986",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -5180,7 +4655,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290386",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -5207,7 +4682,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290231",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -5230,7 +4705,7 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.527Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -5261,7 +4736,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-rogue-house-rockers-3/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/10/High-Hand-Brewing-Company-Rogue-City-Rockers.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -5292,7 +4767,7 @@
       "url": "https://www.atthegrounds.com/event/ncva-presidents-day-tournament-2/",
       "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2025/12/Featured-Images-ATG-3-5.png",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:18.265Z",
+      "scrapedAt": "2026-12-28T19:55:57.257Z",
       "source": "at-the-grounds",
       "confidence": 1
     },
@@ -5324,7 +4799,7 @@
       "url": "https://www.highhandnursery.com/event/on-stage-new-years-eve-with-victori/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/07/High-Hand-Brewery-Music-Victori.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -5348,7 +4823,7 @@
         "special"
       ],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
     },
@@ -5375,7 +4850,7 @@
       ],
       "url": "https://placer.libcal.com/event/18170613",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.451Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -5400,7 +4875,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437253",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.451Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -5425,7 +4900,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289987",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -5453,7 +4928,7 @@
       ],
       "url": "https://placer.libcal.com/event/17763596",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -5480,7 +4955,7 @@
       ],
       "url": "https://placer.libcal.com/event/17437333",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.451Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -5505,7 +4980,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289491",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -5532,7 +5007,7 @@
       ],
       "url": "https://placer.libcal.com/event/18290152",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -5559,7 +5034,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289767",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -5584,7 +5059,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/17437403",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.451Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -5614,7 +5089,7 @@
       "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew/2027-02-17/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
       "confidence": 1
     },
@@ -5641,7 +5116,34 @@
       ],
       "url": "https://placer.libcal.com/event/18170614",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:20.451Z",
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-7cea8f3f",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-18T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18317507",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
       "source": "placer-library-auburn",
       "confidence": 1
     },
@@ -5668,7 +5170,7 @@
       ],
       "url": "https://placer.libcal.com/event/18289577",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:21.370Z",
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
       "source": "placer-library-granite-bay",
       "confidence": 1
     },
@@ -5693,7 +5195,7 @@
       "tags": [],
       "url": "https://placer.libcal.com/event/18289988",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:22.393Z",
+      "scrapedAt": "2026-12-28T19:56:58.770Z",
       "source": "placer-library-rocklin",
       "confidence": 1
     },
@@ -5715,9 +5217,62 @@
       "type": "other",
       "tags": [],
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:49:19.526Z",
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
       "source": "penryn-ptc",
       "confidence": 0.85
+    },
+    {
+      "id": "evt-bb4396af",
+      "title": "NorCal Middle School Basketball Championship",
+      "description": "The NorCal Middle School Basketball Championship brings the region’s top boys and girls teams in grades 3–8 to Roseville, CA for an exciting qualifier-based tournament where every team plays at least four games in Open, Competitive, and Recreation divisions under NFHS rules, with certified officials, live-streamed action, and All-Tournament honors, all hosted at the premier multi-court Roebbelen Center @ The Grounds. @the Grounds Parking: $15 Hotel Information",
+      "date": "2027-02-19T00:00:00-08:00",
+      "startTime": "12:00 AM",
+      "endTime": "11:59 PM",
+      "venue": {
+        "name": "@the Grounds",
+        "address": "700 Event Center Dr",
+        "city": "Roseville",
+        "state": "CA",
+        "zip": "95678",
+        "url": "https://www.atthegrounds.com/events/",
+        "lat": 38.758255,
+        "lng": -121.298361
+      },
+      "type": "other",
+      "tags": [],
+      "url": "https://www.atthegrounds.com/event/norcal-middle-school-basketball-championship/",
+      "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/01/Featured-Images-ATG-3-7.png",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:55:57.257Z",
+      "source": "at-the-grounds",
+      "confidence": 1
+    },
+    {
+      "id": "evt-c84e0f44",
+      "title": "Toddler Time at the Rocklin Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-19T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Rocklin",
+        "address": "4890 Granite Dr",
+        "city": "Rocklin",
+        "state": "CA",
+        "zip": "95677",
+        "url": "https://placer.libcal.com/calendar/rocklin",
+        "lat": 38.789203,
+        "lng": -121.225991
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18290232",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:58.771Z",
+      "source": "placer-library-rocklin",
+      "confidence": 1
     },
     {
       "id": "evt-95528ffd",
@@ -5745,8 +5300,519 @@
       "url": "https://www.highhandnursery.com/event/on-stage-with-road-rage-4/",
       "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/12/High-Hand-Brewery-Music-Road-Rage.jpg",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:38.417Z",
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
       "source": "high-hand-brewing",
+      "confidence": 1
+    },
+    {
+      "id": "evt-3c9a45a3",
+      "title": "On Stage with Groovy Judy",
+      "description": "Come join us at High-Hand Brewery to hear a live performance by Groovy Judy. This band brings the spirit of the psychedelic ‘60s roaring back to life with a vibrant, feel-good stage show packed with iconic hits. Fronted by Bay Area guitarist and performer Groovy Judy—known for her high-energy style, crowd interaction, and influences ranging from Jimi Hendrix to Sly and the Family Stone—this far-out revue celebrates the music and message of the era. Only guests 18 and older may attend our “On Stage” concerts.",
+      "date": "2027-02-21T14:00:00-08:00",
+      "startTime": "2:00 PM",
+      "endTime": "5:00 PM",
+      "venue": {
+        "name": "High Hand Brewing Company",
+        "address": "3750 Taylor Rd",
+        "city": "Loomis",
+        "state": "CA",
+        "zip": "95650",
+        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
+        "lat": 38.818554,
+        "lng": -121.196137
+      },
+      "type": "music",
+      "tags": [
+        "music",
+        "beer",
+        "for-kids"
+      ],
+      "url": "https://www.highhandnursery.com/event/on-stage-with-groovy-judy-2/",
+      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2026/04/High-Hand-Brewery-Music-Groovy-Judy-2.jpg",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
+      "source": "high-hand-brewing",
+      "confidence": 1
+    },
+    {
+      "id": "evt-d2398eb7",
+      "title": "Minimum Day (Conference Prep)",
+      "description": "Minimum day",
+      "date": "2027-02-21T16:00:00-08:00",
+      "venue": {
+        "name": "Penryn School / Penryn PTC",
+        "address": "2001 Taylor Rd",
+        "city": "Penryn",
+        "state": "CA",
+        "zip": "95663",
+        "url": "https://www.penrynptc.com/calendar",
+        "lat": 38.851,
+        "lng": -121.1858
+      },
+      "type": "other",
+      "tags": [],
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:55.907Z",
+      "source": "penryn-ptc",
+      "confidence": 0.75
+    },
+    {
+      "id": "evt-4bc425fa",
+      "title": "After Hours Trivia at the Auburn Library",
+      "description": "Join us for a fun night of trivia at the library! Bring your friends, form a team, and compete for prizes. Don’t miss out on the fun!",
+      "date": "2027-02-21T17:30:00-08:00",
+      "startTime": "5:30 PM",
+      "endTime": "7:00 PM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "trivia",
+      "tags": [
+        "trivia"
+      ],
+      "url": "https://placer.libcal.com/event/17817413",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-ccf23e65",
+      "title": "WFA Supers School",
+      "description": "Join Western Fairs Association for three days of learning, fresh ideas, and connection with fellow competitive exhibits professionals. Designed for superintendents, exhibit coordinators, fair staff, and volunteers, Supers School offers an opportunity to strengthen your skills, exchange ideas, and discover new ways to support exhibitors and create engaging exhibits. Hotel Information",
+      "date": "2027-02-23T00:00:00-08:00",
+      "startTime": "12:00 AM",
+      "endTime": "11:59 PM",
+      "venue": {
+        "name": "@the Grounds",
+        "address": "700 Event Center Dr",
+        "city": "Roseville",
+        "state": "CA",
+        "zip": "95678",
+        "url": "https://www.atthegrounds.com/events/",
+        "lat": 38.758255,
+        "lng": -121.298361
+      },
+      "type": "workshop",
+      "tags": [
+        "workshop"
+      ],
+      "url": "https://www.atthegrounds.com/event/wfa-super-school/",
+      "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2024/08/Featured-Images-ATG-3-8.png",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:55:57.257Z",
+      "source": "at-the-grounds",
+      "confidence": 1
+    },
+    {
+      "id": "evt-8124111d",
+      "title": "Tai Chi at the Auburn Library",
+      "description": "Enjoy a gentle T'ai Chi (White Dragon Short Form) session featuring slow, flowing movements and mindful breathing. Improve balance, flexibility, and relaxation while promoting overall well-being. All experience levels are welcome! Note: First-time attendees should arrive at 7:45 for registration paperwork.",
+      "date": "2027-02-23T08:00:00-08:00",
+      "startTime": "8:00 AM",
+      "endTime": "9:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "comedy",
+      "tags": [
+        "comedy"
+      ],
+      "url": "https://placer.libcal.com/event/18170615",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-00d381bc",
+      "title": "Baby Lapsit at the Auburn Library",
+      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
+      "date": "2027-02-23T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:30 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [],
+      "url": "https://placer.libcal.com/event/17437254",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-61e267cc",
+      "title": "Baby Lapsit at the Rocklin Library",
+      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
+      "date": "2027-02-23T10:30:00-08:00",
+      "startTime": "10:30 AM",
+      "endTime": "11:30 AM",
+      "venue": {
+        "name": "Placer County Library - Rocklin",
+        "address": "4890 Granite Dr",
+        "city": "Rocklin",
+        "state": "CA",
+        "zip": "95677",
+        "url": "https://placer.libcal.com/calendar/rocklin",
+        "lat": 38.789203,
+        "lng": -121.225991
+      },
+      "type": "other",
+      "tags": [],
+      "url": "https://placer.libcal.com/event/18289989",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:58.771Z",
+      "source": "placer-library-rocklin",
+      "confidence": 1
+    },
+    {
+      "id": "evt-7126a364",
+      "title": "Chick-fil-A Rocklin Dine & Donate",
+      "date": "2027-02-23T17:00:00-08:00",
+      "startTime": "5:00 PM",
+      "endTime": "8:00 PM",
+      "venue": {
+        "name": "Penryn School / Penryn PTC",
+        "address": "2001 Taylor Rd",
+        "city": "Penryn",
+        "state": "CA",
+        "zip": "95663",
+        "url": "https://www.penrynptc.com/calendar",
+        "lat": 38.851,
+        "lng": -121.1858
+      },
+      "type": "other",
+      "tags": [],
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:55.908Z",
+      "source": "penryn-ptc",
+      "confidence": 0.85
+    },
+    {
+      "id": "evt-c7b077c3",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-24T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/17437334",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-ac5353eb",
+      "title": "Baby Lapsit at the Granite Bay Library",
+      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
+      "date": "2027-02-24T10:30:00-08:00",
+      "startTime": "10:30 AM",
+      "endTime": "11:30 AM",
+      "venue": {
+        "name": "Placer County Library - Granite Bay",
+        "address": "6475 Douglas Blvd",
+        "city": "Granite Bay",
+        "state": "CA",
+        "zip": "95746",
+        "url": "https://placer.libcal.com/calendar/granite-bay",
+        "lat": 38.743746,
+        "lng": -121.180929
+      },
+      "type": "other",
+      "tags": [],
+      "url": "https://placer.libcal.com/event/18289492",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
+      "source": "placer-library-granite-bay",
+      "confidence": 1
+    },
+    {
+      "id": "evt-b955c0e8",
+      "title": "Toddler Time at the Rocklin Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-24T10:30:00-08:00",
+      "startTime": "10:30 AM",
+      "endTime": "11:00 AM",
+      "venue": {
+        "name": "Placer County Library - Rocklin",
+        "address": "4890 Granite Dr",
+        "city": "Rocklin",
+        "state": "CA",
+        "zip": "95677",
+        "url": "https://placer.libcal.com/calendar/rocklin",
+        "lat": 38.789203,
+        "lng": -121.225991
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18290153",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:58.771Z",
+      "source": "placer-library-rocklin",
+      "confidence": 1
+    },
+    {
+      "id": "evt-7c20313d",
+      "title": "Book Club at the Auburn Library",
+      "description": "Join us for our monthly book club discussions for adults. You'll meet new people with similar interests and chat with our library staff about our monthly selection. Learn and discuss different perspectives in this safe and respectful environment. No Registration Required",
+      "date": "2027-02-24T15:00:00-08:00",
+      "startTime": "3:00 PM",
+      "endTime": "4:00 PM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "workshop",
+      "tags": [
+        "workshop"
+      ],
+      "url": "https://placer.libcal.com/event/17437427",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-cda790ee",
+      "title": "Hump Day Live’s Jam Nite with Melissa & Andrew",
+      "description": "Join us at High-Hand Brewery as we launch our new Hump Day Jam Nite! Every Wednesday, we’re opening the stage to musicians of all kinds—bring your axe, your voice, your full band, or just the urge to play. When you arrive, find Melissa to sign up and lock in your spot. High-Hand’s pro backline will be ready for you. Solo players will be paired up into spontaneous jam groups, and together you’ll decide what to play—keeping it loose, creative, and fun. It’s all about rocking out, connecting with fellow musicians, and celebrating the amazing music community we’re surrounded by. Each week will also feature a guest band to keep the night energized and inspiring. Come jam, hang out, and make your Wednesday groove. Only guests 18 and older may attend our “On Stage” concerts.",
+      "date": "2027-02-24T18:00:00-08:00",
+      "startTime": "6:00 PM",
+      "endTime": "9:00 PM",
+      "venue": {
+        "name": "High Hand Brewing Company",
+        "address": "3750 Taylor Rd",
+        "city": "Loomis",
+        "state": "CA",
+        "zip": "95650",
+        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
+        "lat": 38.818554,
+        "lng": -121.196137
+      },
+      "type": "music",
+      "tags": [
+        "music",
+        "beer",
+        "wednesday"
+      ],
+      "url": "https://www.highhandnursery.com/event/hump-day-lives-jam-nite-with-melissa-andrew/2027-02-24/",
+      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2025/11/High-Hand-Brewing-Company-Jam-Nite.jpg",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
+      "source": "high-hand-brewing",
+      "confidence": 1
+    },
+    {
+      "id": "evt-05917181",
+      "title": "Tai Chi at the Auburn Library",
+      "description": "Enjoy a gentle T'ai Chi (White Dragon Short Form) session featuring slow, flowing movements and mindful breathing. Improve balance, flexibility, and relaxation while promoting overall well-being. All experience levels are welcome! Note: First-time attendees should arrive at 7:45 for registration paperwork.",
+      "date": "2027-02-25T08:00:00-08:00",
+      "startTime": "8:00 AM",
+      "endTime": "9:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "comedy",
+      "tags": [
+        "comedy"
+      ],
+      "url": "https://placer.libcal.com/event/18170616",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-3e227847",
+      "title": "Toddler Time at the Auburn Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-25T09:30:00-08:00",
+      "startTime": "9:30 AM",
+      "endTime": "10:00 AM",
+      "venue": {
+        "name": "Placer County Library - Auburn",
+        "address": "350 Nevada St",
+        "city": "Auburn",
+        "state": "CA",
+        "zip": "95603",
+        "url": "https://placer.libcal.com/calendar/auburn",
+        "lat": 38.906594,
+        "lng": -121.082352
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18317508",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.041Z",
+      "source": "placer-library-auburn",
+      "confidence": 1
+    },
+    {
+      "id": "evt-b16a89ce",
+      "title": "Toddler Time at the Granite Bay Library",
+      "description": "Toddler Time is a 25-30 minute program that includes movement, songs and books to develop First 5 skills for children 18-36 months and their caregivers. No Registration Required",
+      "date": "2027-02-25T10:30:00-08:00",
+      "startTime": "10:30 AM",
+      "endTime": "11:00 AM",
+      "venue": {
+        "name": "Placer County Library - Granite Bay",
+        "address": "6475 Douglas Blvd",
+        "city": "Granite Bay",
+        "state": "CA",
+        "zip": "95746",
+        "url": "https://placer.libcal.com/calendar/granite-bay",
+        "lat": 38.743746,
+        "lng": -121.180929
+      },
+      "type": "other",
+      "tags": [
+        "for-kids"
+      ],
+      "url": "https://placer.libcal.com/event/18289578",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:57.682Z",
+      "source": "placer-library-granite-bay",
+      "confidence": 1
+    },
+    {
+      "id": "evt-f1cc6426",
+      "title": "Baby Lapsit at the Rocklin Library",
+      "description": "Baby Lapsit is a 30 minute program with an additional 30 minutes of play afterwards that includes books, songs, rhymes, bounces, and playtime for babies 0-24 months and their caregivers. No Registration Required",
+      "date": "2027-02-25T10:30:00-08:00",
+      "startTime": "10:30 AM",
+      "endTime": "11:30 AM",
+      "venue": {
+        "name": "Placer County Library - Rocklin",
+        "address": "4890 Granite Dr",
+        "city": "Rocklin",
+        "state": "CA",
+        "zip": "95677",
+        "url": "https://placer.libcal.com/calendar/rocklin",
+        "lat": 38.789203,
+        "lng": -121.225991
+      },
+      "type": "other",
+      "tags": [],
+      "url": "https://placer.libcal.com/event/18289990",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:58.771Z",
+      "source": "placer-library-rocklin",
+      "confidence": 1
+    },
+    {
+      "id": "evt-ec4a04ae",
+      "title": "On Stage with The Used Cars",
+      "description": "Come join us at High-Hand Brewery to hear a live performance by The Used Cars. Step into a nostalgic journey through the iconic sounds of the 80s new wave synth-pop era with The Used Cars. Keeping the spirit of The Cars alive, this dynamic band faithfully delivers all the hits from the 1978 eponymous album to the 1984 release of Heartbeat City. With dual lead singers expertly channeling the essence of Ric Ocasek and Benjamin Orr, The Used Cars create an authentic experience that might make you believe you’re listening to the original legends. Their genuine passion for the music propels them to infuse an extra dose of magic into every performance, ensuring a night on the dance floor that’s exactly what you’ve been craving. You can learn more about them by clicking here to visit their website . Only guests 18 and older may attend our “On Stage” concerts.",
+      "date": "2027-02-26T18:00:00-08:00",
+      "startTime": "6:00 PM",
+      "endTime": "9:00 PM",
+      "venue": {
+        "name": "High Hand Brewing Company",
+        "address": "3750 Taylor Rd",
+        "city": "Loomis",
+        "state": "CA",
+        "zip": "95650",
+        "url": "https://www.highhandnursery.com/events/category/high-hand-brewing-company/",
+        "lat": 38.818554,
+        "lng": -121.196137
+      },
+      "type": "music",
+      "tags": [
+        "music",
+        "beer",
+        "paint",
+        "workshop"
+      ],
+      "url": "https://www.highhandnursery.com/event/on-stage-with-the-used-cars-11/",
+      "imageUrl": "https://www.highhandnursery.com/wp-content/uploads/2023/12/High-Hand-Brewery-Music-The-Used-Cars.jpg",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:56:18.774Z",
+      "source": "high-hand-brewing",
+      "confidence": 1
+    },
+    {
+      "id": "evt-3a11f3ec",
+      "title": "Troy Ramey: An Evening of Songs & Stories",
+      "description": "Get ready for an incredible night of Songs & Stories with songwriter/storyteller, Troy Ramey! Join us at Johnson Hall @ The Grounds in Roseville, CA on Friday 02/26 , for an intimate, theater-style show. Troy, a folk/Americana and heartland country artist, brings his songs to life in an intimate, storyteller-style performance, weaving each original song together with the story behind it. Known for blending witty commentary with deeply personal, heartfelt songwriting, Troy creates a truly immersive experience. Audiences can expect a journey that moves effortlessly from laughter to tears, making for an unforgettable evening. A portion of the ticket sales for this event will be donated to Sound Mind Live, a non-profit organization that focuses on building community and fostering open dialogue around mental health through music. Troy is a passionate mental health advocate. Many of his songs are inspired by his personal experiences with depression and anxiety. Doors: 7:00 PM | Show: 7:30 PM Ticket Information @the Grounds Parking: $15",
+      "date": "2027-02-26T19:30:00-08:00",
+      "startTime": "7:30 PM",
+      "endTime": "7:30 PM",
+      "venue": {
+        "name": "@the Grounds",
+        "address": "700 Event Center Dr",
+        "city": "Roseville",
+        "state": "CA",
+        "zip": "95678",
+        "url": "https://www.atthegrounds.com/events/",
+        "lat": 38.758255,
+        "lng": -121.298361
+      },
+      "type": "music",
+      "tags": [
+        "music",
+        "beer",
+        "paint",
+        "friday"
+      ],
+      "url": "https://www.atthegrounds.com/event/troy-ramey-an-evening-of-songs-stories/",
+      "imageUrl": "https://www.atthegrounds.com/wp-content/uploads/2026/12/Featured-Images-ATG-3-19.png",
+      "isRecurring": false,
+      "scrapedAt": "2026-12-28T19:55:57.258Z",
+      "source": "at-the-grounds",
       "confidence": 1
     },
     {
@@ -5774,7 +5840,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:19.265Z",
+      "scrapedAt": "2026-12-28T19:55:57.524Z",
       "source": "auburn-sra",
       "confidence": 1
     },
@@ -5803,7 +5869,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:19.265Z",
+      "scrapedAt": "2026-12-28T19:55:57.524Z",
       "source": "auburn-sra",
       "confidence": 1
     },
@@ -5832,7 +5898,7 @@
       "url": "https://www.parks.ca.gov/?page_id=26506",
       "price": "Free",
       "isRecurring": false,
-      "scrapedAt": "2026-12-21T18:48:19.265Z",
+      "scrapedAt": "2026-12-28T19:55:57.524Z",
       "source": "auburn-sra",
       "confidence": 1
     }
