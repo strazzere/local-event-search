@@ -23,15 +23,15 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "axios-retry": "^4.5.0",
     "cheerio": "^1.2.0",
     "commander": "^15.1.0",
     "date-fns": "^4.4.0",
     "date-fns-tz": "^3.2.0",
-    "ical-generator": "^11.1.4",
+    "ical-generator": "^11.1.5",
     "ical.js": "^2.2.1",
-    "playwright": "^1.66.0",
+    "playwright": "^1.66.1",
     "winston": "^3.19.0",
     "zod": "^4.6.7"
   },
